@@ -1,0 +1,1087 @@
+@charset "UTF-8";
+/* ==========================================================================
+   ACERVO VIVO — Museu Digital da Memória Afro-Brasileira
+   Folha de estilo autoral. Carregada DEPOIS do Bootstrap 5.3 para
+   sobrescrever as variáveis CSS do framework.
+
+   Sumário
+   1.  Tokens (cores, tipografia, espaçamento)
+   2.  Sobrescrita das variáveis do Bootstrap
+   3.  Base e acessibilidade
+   4.  Tipografia editorial
+   5.  Marcações de arquivo (tira de calibração, marcas de registro)
+   6.  Cabeçalho e navegação
+   7.  Hero
+   8.  Seções e títulos
+   9.  Ficha catalográfica (elemento-assinatura)
+   10. Cards, pilares e listas
+   11. Linha do tempo
+   12. Componentes Bootstrap customizados
+   13. Formulário
+   14. Rodapé
+   15. Responsividade e movimento reduzido
+   ========================================================================== */
+
+/* ==========================================================================
+   1. TOKENS
+   ========================================================================== */
+
+:root {
+  /* Cor — anil de azulejo e de índigo sobre branco-frio de mesa de scanner */
+  --mad-tinta:      #10131a;
+  --mad-tinta-70:   #454c59;
+  --mad-cinza:      #5b6472;
+  --mad-anil:       #1d3fa8;
+  --mad-anil-800:   #152c73;
+  --mad-anil-900:   #0d1c4d;
+  --mad-papel:      #edf0f4;
+  --mad-papel-alto: #f7f9fb;
+  --mad-cal:        #ffffff;
+  --mad-linha:      #c9d1dc;
+  --mad-linha-forte:#9aa6b8;
+  --mad-ocre:       #e0a500;
+  --mad-ocre-esc:   #8f6a00;
+  --mad-alerta:     #a8171b;
+
+  /* Tipografia */
+  --mad-display: "Archivo", "Arial Narrow", "Helvetica Neue", Arial, sans-serif;
+  --mad-corpo:   "Spectral", Georgia, "Times New Roman", serif;
+  --mad-mono:    "IBM Plex Mono", "Consolas", "Courier New", monospace;
+
+  /* Ritmo vertical das seções */
+  --mad-secao-y:   clamp(3.5rem, 7vw, 6.5rem);
+  --mad-medida:    68ch; /* medida ideal de leitura */
+
+  /* Traço */
+  --mad-borda:     1px solid var(--mad-linha);
+  --mad-borda-alt: 1px solid var(--mad-linha-forte);
+}
+
+/* ==========================================================================
+   2. SOBRESCRITA DAS VARIÁVEIS DO BOOTSTRAP
+   O Bootstrap 5.3 expõe suas cores e medidas como custom properties.
+   Redefini-las é a forma correta de tematizar sem recompilar o Sass.
+   ========================================================================== */
+
+:root,
+[data-bs-theme="light"] {
+  --bs-body-bg:            var(--mad-papel);
+  --bs-body-color:         var(--mad-tinta);
+  --bs-body-font-family:   var(--mad-corpo);
+  --bs-body-font-size:     1.0625rem;
+  --bs-body-line-height:   1.72;
+
+  --bs-emphasis-color:     var(--mad-tinta);
+  --bs-secondary-color:    var(--mad-cinza);
+  --bs-tertiary-bg:        var(--mad-papel-alto);
+
+  --bs-primary:            #1d3fa8;
+  --bs-primary-rgb:        29, 63, 168;
+  --bs-secondary:          #5b6472;
+  --bs-secondary-rgb:      91, 100, 114;
+  --bs-warning:            #e0a500;
+  --bs-warning-rgb:        224, 165, 0;
+  --bs-danger:             #a8171b;
+  --bs-danger-rgb:         168, 23, 27;
+
+  --bs-link-color:         var(--mad-anil);
+  --bs-link-color-rgb:     29, 63, 168;
+  --bs-link-hover-color:   var(--mad-anil-900);
+  --bs-link-underline-opacity: .35;
+
+  --bs-border-color:       var(--mad-linha);
+  --bs-border-radius:      0;
+  --bs-border-radius-sm:   0;
+  --bs-border-radius-lg:   0;
+  --bs-border-radius-xl:   0;
+
+  --bs-heading-color:      var(--mad-tinta);
+  --bs-font-monospace:     var(--mad-mono);
+}
+
+/* ==========================================================================
+   3. BASE E ACESSIBILIDADE
+   ========================================================================== */
+
+html { scroll-behavior: smooth; }
+
+/* O .container do Bootstrap usa padding de metade do gutter (12px por padrão),
+   enquanto uma .row com g-5 aplica margens negativas de 24px — o que faz a
+   linha ultrapassar o container e gerar rolagem horizontal. Igualar o gutter do
+   container elimina o estouro na origem e alinha todo o conteúdo a 24px,
+   independentemente do gutter usado na linha. */
+.container { --bs-gutter-x: 3rem; }
+
+body {
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+/* Foco sempre visível — requisito de navegação por teclado. */
+:focus-visible {
+  outline: 3px solid var(--mad-ocre);
+  outline-offset: 2px;
+}
+
+/* Atalho para pular direto ao conteúdo. Visível só quando recebe foco. */
+.pular-conteudo {
+  position: absolute;
+  left: 1rem;
+  top: -4rem;
+  z-index: 2000;
+  padding: .65rem 1.1rem;
+  background: var(--mad-ocre);
+  color: var(--mad-tinta);
+  font-family: var(--mad-mono);
+  font-size: .8rem;
+  text-transform: uppercase;
+  letter-spacing: .08em;
+  text-decoration: none;
+  transition: top .18s ease;
+}
+.pular-conteudo:focus { top: 1rem; }
+
+::selection { background: var(--mad-ocre); color: var(--mad-tinta); }
+
+img { max-width: 100%; height: auto; }
+
+/* ==========================================================================
+   4. TIPOGRAFIA EDITORIAL
+   Grotesca condensada em caixa-alta nos títulos (rótulo de caixa de arquivo);
+   serifa de tela no corpo (leitura longa). A inversão é proposital.
+   ========================================================================== */
+
+h1, h2, h3, h4, h5, h6,
+.fonte-display {
+  font-family: var(--mad-display);
+  font-weight: 700;
+  font-stretch: 88%;
+  letter-spacing: -.005em;
+  line-height: 1.06;
+  text-wrap: balance;
+}
+
+h1, .h1 { font-size: clamp(2.4rem, 6vw, 4.1rem); text-transform: uppercase; letter-spacing: -.015em; }
+h2, .h2 { font-size: clamp(1.75rem, 3.6vw, 2.6rem); text-transform: uppercase; }
+h3, .h3 { font-size: clamp(1.2rem, 2vw, 1.45rem); line-height: 1.2; }
+h4, .h4 { font-size: 1.05rem; line-height: 1.25; }
+
+p { max-width: var(--mad-medida); }
+
+.texto-medida { max-width: var(--mad-medida); }
+
+/* Linha de abertura de seção ou de artigo. */
+.entrada {
+  font-size: clamp(1.1rem, 2.1vw, 1.32rem);
+  line-height: 1.6;
+  color: var(--mad-tinta-70);
+}
+
+/* Rótulo monoespaçado — a voz do catálogo. */
+.rotulo {
+  display: inline-block;
+  font-family: var(--mad-mono);
+  font-size: .7rem;
+  font-weight: 500;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  color: var(--mad-cinza);
+}
+
+.rotulo-ocre { color: var(--mad-ocre-esc); }
+.rotulo-cal  { color: rgba(255, 255, 255, .72); }
+
+/* Citação de fonte bibliográfica. */
+.citacao {
+  border-left: 3px solid var(--mad-ocre);
+  padding: .2rem 0 .2rem 1.5rem;
+  margin: 2rem 0;
+  font-size: 1.2rem;
+  line-height: 1.55;
+  font-style: italic;
+  color: var(--mad-tinta);
+  max-width: 60ch;
+}
+.citacao cite {
+  display: block;
+  margin-top: .9rem;
+  font: 500 .74rem/1.5 var(--mad-mono);
+  font-style: normal;
+  letter-spacing: .07em;
+  text-transform: uppercase;
+  color: var(--mad-cinza);
+}
+/* A citação define cor própria e por isso precisa ser reajustada
+   quando aparece sobre fundo escuro. */
+.secao-escura .citacao      { color: rgba(255, 255, 255, .92); }
+.secao-escura .citacao cite { color: var(--mad-ocre); }
+
+/* Termo de indexação. O argumento de Sansone: o que não é indexado não é
+   lembrado. Os termos acrescentados ao índice recebem a marca "+". */
+.termo {
+  display: inline-block;
+  padding: .18rem .55rem;
+  border: 1px solid var(--mad-linha-forte);
+  font-family: var(--mad-mono);
+  font-size: .72rem;
+  letter-spacing: .04em;
+  color: var(--mad-tinta-70);
+  background: var(--mad-cal);
+}
+.termo-novo {
+  border-color: var(--mad-ocre);
+  background: rgba(224, 165, 0, .14);
+  color: var(--mad-ocre-esc);
+  font-weight: 600;
+}
+.termo-novo::before { content: "+ "; }
+
+/* ==========================================================================
+   5. MARCAÇÕES DE ARQUIVO
+   Vocabulário da mesa de digitalização: tira de calibração e marcas de
+   registro. Usadas com parcimônia, como pontuação da página.
+   ========================================================================== */
+
+.tira-calibracao {
+  display: flex;
+  height: 6px;
+  width: 100%;
+  overflow: hidden;
+}
+.tira-calibracao span { flex: 1 1 0; }
+.tira-calibracao span:nth-child(1) { background: var(--mad-tinta); }
+.tira-calibracao span:nth-child(2) { background: var(--mad-cinza); }
+.tira-calibracao span:nth-child(3) { background: var(--mad-linha-forte); }
+.tira-calibracao span:nth-child(4) { background: var(--mad-linha); }
+.tira-calibracao span:nth-child(5) { background: var(--mad-cal); }
+.tira-calibracao span:nth-child(6) { background: var(--mad-ocre); }
+.tira-calibracao span:nth-child(7) { background: var(--mad-anil); }
+.tira-calibracao span:nth-child(8) { background: var(--mad-anil-900); }
+
+/* Caixa com marcas de registro nos quatro cantos. */
+.marcas-registro { position: relative; }
+.marcas-registro::before,
+.marcas-registro::after {
+  content: "";
+  position: absolute;
+  width: 14px;
+  height: 14px;
+  border: 0 solid var(--mad-linha-forte);
+  pointer-events: none;
+}
+.marcas-registro::before {
+  top: -1px; left: -1px;
+  border-top-width: 2px; border-left-width: 2px;
+}
+.marcas-registro::after {
+  bottom: -1px; right: -1px;
+  border-bottom-width: 2px; border-right-width: 2px;
+}
+
+/* ==========================================================================
+   6. CABEÇALHO E NAVEGAÇÃO
+   ========================================================================== */
+
+.faixa-topo {
+  background: var(--mad-anil-900);
+  color: rgba(255, 255, 255, .78);
+  font-family: var(--mad-mono);
+  font-size: .7rem;
+  letter-spacing: .09em;
+  text-transform: uppercase;
+  padding: .45rem 0;
+}
+.faixa-topo a { color: var(--mad-ocre); text-decoration: none; }
+.faixa-topo a:hover { text-decoration: underline; }
+
+.navbar-acervo {
+  --bs-navbar-padding-y: .85rem;
+  --bs-navbar-color: var(--mad-tinta-70);
+  --bs-navbar-hover-color: var(--mad-anil);
+  --bs-navbar-active-color: var(--mad-anil);
+  --bs-navbar-toggler-border-color: var(--mad-linha-forte);
+  --bs-navbar-toggler-focus-width: 3px;
+  background: var(--mad-cal);
+  border-bottom: 2px solid var(--mad-tinta);
+}
+
+.navbar-acervo .nav-link {
+  font-family: var(--mad-display);
+  font-size: .82rem;
+  font-weight: 600;
+  font-stretch: 88%;
+  letter-spacing: .07em;
+  text-transform: uppercase;
+  padding-inline: .85rem;
+  position: relative;
+}
+/* Sublinhado ocre marca a página corrente. */
+.navbar-acervo .nav-link.active::after {
+  content: "";
+  position: absolute;
+  left: .85rem;
+  right: .85rem;
+  bottom: .1rem;
+  height: 3px;
+  background: var(--mad-ocre);
+}
+
+.marca {
+  display: flex;
+  align-items: center;
+  gap: .7rem;
+  text-decoration: none;
+}
+.marca img { width: 38px; height: 38px; }
+.marca-texto { line-height: 1; }
+.marca-nome {
+  display: block;
+  font-family: var(--mad-display);
+  font-weight: 700;
+  font-stretch: 88%;
+  font-size: 1.24rem;
+  letter-spacing: -.01em;
+  text-transform: uppercase;
+  color: var(--mad-tinta);
+}
+.marca-sub {
+  display: block;
+  margin-top: .22rem;
+  font-family: var(--mad-mono);
+  font-size: .58rem;
+  letter-spacing: .13em;
+  text-transform: uppercase;
+  color: var(--mad-cinza);
+}
+
+.dropdown-menu-acervo {
+  --bs-dropdown-border-color: var(--mad-tinta);
+  --bs-dropdown-border-width: 2px;
+  --bs-dropdown-link-active-bg: var(--mad-anil);
+  --bs-dropdown-padding-y: 0;
+  --bs-dropdown-item-padding-y: .6rem;
+  --bs-dropdown-font-size: .9rem;
+  box-shadow: 6px 6px 0 rgba(16, 19, 26, .1);
+}
+
+/* ==========================================================================
+   7. HERO
+   ========================================================================== */
+
+.hero {
+  background: var(--mad-anil-900);
+  color: var(--mad-cal);
+  position: relative;
+  overflow: hidden;
+}
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: url("../img/padrao-trama.svg");
+  background-size: 150px;
+  opacity: .85;
+  pointer-events: none;
+}
+.hero > .container { position: relative; z-index: 1; }
+.hero h1 { color: var(--mad-cal); }
+.hero .entrada { color: rgba(255, 255, 255, .8); }
+
+/* A palavra que carrega o argumento da página. */
+.destaque-ocre {
+  color: var(--mad-ocre);
+  font-style: normal;
+}
+
+.hero-ficha {
+  background: rgba(255, 255, 255, .06);
+  border: 1px solid rgba(255, 255, 255, .22);
+  padding: 1.5rem;
+}
+.hero-ficha dt {
+  font-family: var(--mad-mono);
+  font-size: .64rem;
+  letter-spacing: .13em;
+  text-transform: uppercase;
+  color: var(--mad-ocre);
+  margin-bottom: .15rem;
+}
+.hero-ficha dd {
+  font-family: var(--mad-mono);
+  font-size: .84rem;
+  color: rgba(255, 255, 255, .9);
+  margin-bottom: 1.05rem;
+}
+.hero-ficha dd:last-child { margin-bottom: 0; }
+
+/* Cabeçalho compacto das páginas internas. */
+.cabecalho-pagina {
+  background: var(--mad-anil-900);
+  color: var(--mad-cal);
+  padding-top: 3.2rem;
+  padding-bottom: 3.2rem;
+  position: relative;
+  overflow: hidden;
+}
+.cabecalho-pagina::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: url("../img/padrao-trama.svg");
+  background-size: 150px;
+  opacity: .75;
+}
+.cabecalho-pagina > .container { position: relative; z-index: 1; }
+.cabecalho-pagina h1 { color: var(--mad-cal); font-size: clamp(2rem, 4.6vw, 3.1rem); }
+.cabecalho-pagina .entrada { color: rgba(255, 255, 255, .8); }
+
+/* Breadcrumb sobre fundo escuro. */
+.breadcrumb-acervo {
+  --bs-breadcrumb-divider-color: rgba(255, 255, 255, .45);
+  --bs-breadcrumb-item-active-color: rgba(255, 255, 255, .7);
+  --bs-breadcrumb-font-size: .72rem;
+  --bs-breadcrumb-margin-bottom: 1.1rem;
+  font-family: var(--mad-mono);
+  letter-spacing: .1em;
+  text-transform: uppercase;
+}
+.breadcrumb-acervo a { color: var(--mad-ocre); text-decoration: none; }
+.breadcrumb-acervo a:hover { text-decoration: underline; }
+
+/* ==========================================================================
+   8. SEÇÕES E TÍTULOS
+   ========================================================================== */
+
+.secao { padding-block: var(--mad-secao-y); }
+.secao-compacta { padding-block: calc(var(--mad-secao-y) * .62); }
+.secao-cal    { background: var(--mad-cal); }
+.secao-alto   { background: var(--mad-papel-alto); }
+.secao-escura { background: var(--mad-anil-900); color: rgba(255, 255, 255, .82); }
+.secao-escura h2,
+.secao-escura h3 { color: var(--mad-cal); }
+.secao-escura .rotulo { color: var(--mad-ocre); }
+/* Links de texto sobre fundo escuro: o anil padrão não teria contraste. */
+.secao-escura a:not(.btn) { color: var(--mad-ocre); }
+
+/* Título de seção com numeração de dossiê. A numeração indica ordem de
+   leitura real da página, não enfeite. */
+.titulo-secao {
+  display: flex;
+  align-items: baseline;
+  gap: 1rem;
+  padding-bottom: .9rem;
+  margin-bottom: 2.2rem;
+  border-bottom: 2px solid var(--mad-tinta);
+}
+.secao-escura .titulo-secao { border-bottom-color: rgba(255, 255, 255, .3); }
+.titulo-secao .numero {
+  flex: none;
+  font-family: var(--mad-mono);
+  font-size: .8rem;
+  font-weight: 600;
+  color: var(--mad-ocre-esc);
+}
+.secao-escura .titulo-secao .numero { color: var(--mad-ocre); }
+
+/* ==========================================================================
+   9. FICHA CATALOGRÁFICA — ELEMENTO-ASSINATURA
+   Toda peça do site é apresentada como um registro de catálogo: imagem,
+   título e os campos que a tornam recuperável.
+   ========================================================================== */
+
+.ficha {
+  --bs-card-bg: var(--mad-cal);
+  --bs-card-border-color: var(--mad-linha);
+  --bs-card-border-width: 1px;
+  --bs-card-spacer-x: 1.15rem;
+  --bs-card-spacer-y: 1.15rem;
+  height: 100%;
+  transition: box-shadow .18s ease, transform .18s ease, border-color .18s ease;
+}
+.ficha:hover,
+.ficha:focus-within {
+  border-color: var(--mad-tinta);
+  box-shadow: 7px 7px 0 rgba(29, 63, 168, .16);
+  transform: translateY(-2px);
+}
+
+.ficha-imagem {
+  position: relative;
+  display: block;
+  background: var(--mad-papel);
+  border-bottom: 1px solid var(--mad-linha);
+}
+.ficha-imagem img { display: block; width: 100%; }
+
+/* Etiqueta de suporte, canto superior esquerdo da "digitalização". */
+.ficha-suporte {
+  position: absolute;
+  top: 0;
+  left: 0;
+  padding: .28rem .6rem;
+  background: var(--mad-tinta);
+  color: var(--mad-cal);
+  font-family: var(--mad-mono);
+  font-size: .62rem;
+  font-weight: 500;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+}
+
+/* Registro numérico, canto superior direito. */
+.ficha-registro {
+  position: absolute;
+  top: 0;
+  right: 0;
+  padding: .28rem .6rem;
+  background: rgba(255, 255, 255, .92);
+  border-left: 1px solid var(--mad-linha);
+  border-bottom: 1px solid var(--mad-linha);
+  font-family: var(--mad-mono);
+  font-size: .62rem;
+  color: var(--mad-tinta-70);
+  letter-spacing: .06em;
+}
+
+.ficha-titulo {
+  font-size: 1.06rem;
+  margin-bottom: .5rem;
+}
+.ficha-titulo a {
+  color: inherit;
+  text-decoration: none;
+}
+.ficha-titulo a:hover { color: var(--mad-anil); }
+
+.ficha-resumo {
+  font-size: .93rem;
+  line-height: 1.6;
+  color: var(--mad-tinta-70);
+  margin-bottom: 1rem;
+}
+
+/* Lista de campos do registro. */
+.campos {
+  margin: 0;
+  border-top: 1px dashed var(--mad-linha);
+  padding-top: .8rem;
+  font-family: var(--mad-mono);
+  font-size: .7rem;
+  line-height: 1.5;
+}
+.campos > div {
+  display: grid;
+  grid-template-columns: 6.6rem 1fr;
+  gap: .5rem;
+  padding-block: .18rem;
+}
+.campos dt {
+  color: var(--mad-cinza);
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  font-weight: 400;
+}
+.campos dd {
+  margin: 0;
+  color: var(--mad-tinta);
+}
+
+/* ==========================================================================
+   10. CARDS, PILARES E LISTAS
+   ========================================================================== */
+
+/* Os quatro conceitos de política de acervo. */
+.pilar {
+  background: var(--mad-cal);
+  border: 1px solid var(--mad-linha);
+  border-top: 4px solid var(--mad-anil);
+  padding: 1.7rem 1.5rem;
+  height: 100%;
+}
+/* A cor do filete superior varia por posição na linha do grid. O seletor
+   precisa mirar a coluna, não o pilar: o pilar é filho único da coluna. */
+.pilares > *:nth-child(4n+2) .pilar { border-top-color: var(--mad-ocre); }
+.pilares > *:nth-child(4n+3) .pilar { border-top-color: var(--mad-tinta); }
+.pilares > *:nth-child(4n+4) .pilar { border-top-color: var(--mad-anil-800); }
+.pilar h3 { margin-bottom: .7rem; }
+.pilar p {
+  font-size: .95rem;
+  line-height: 1.62;
+  color: var(--mad-tinta-70);
+  margin-bottom: 0;
+}
+.pilar .rotulo { margin-bottom: .8rem; }
+
+/* Card de exposição com legenda sobreposta. */
+.cartaz {
+  position: relative;
+  display: block;
+  overflow: hidden;
+  background: var(--mad-anil-900);
+  text-decoration: none;
+}
+.cartaz img {
+  display: block;
+  width: 100%;
+  transition: transform .4s ease;
+}
+.cartaz:hover img,
+.cartaz:focus-visible img { transform: scale(1.04); }
+.cartaz-legenda {
+  position: absolute;
+  inset-inline: 0;
+  bottom: 0;
+  padding: 2.6rem 1.3rem 1.2rem;
+  background: linear-gradient(to top, rgba(13, 28, 77, .95), rgba(13, 28, 77, 0));
+  color: var(--mad-cal);
+}
+.cartaz-legenda h3 { color: var(--mad-cal); margin-bottom: .3rem; }
+
+/* Reprodução de peça em destaque, com altura limitada para não dominar a
+   página. "contain" preserva as inscrições internas da digitalização. */
+.midia-limitada {
+  width: 100%;
+  height: clamp(260px, 34vw, 440px);
+  object-fit: contain;
+  background: var(--mad-papel);
+}
+
+/* Estatística de acervo. */
+.numero-grande {
+  font-family: var(--mad-display);
+  font-weight: 700;
+  font-stretch: 88%;
+  font-size: clamp(2.6rem, 6vw, 3.6rem);
+  line-height: 1;
+  color: var(--mad-ocre);
+  display: block;
+}
+
+/* Lista de definições em duas colunas. */
+.lista-campos {
+  font-family: var(--mad-mono);
+  font-size: .8rem;
+}
+
+/* ==========================================================================
+   11. LINHA DO TEMPO
+   Construída sobre o grid do Bootstrap; o eixo e os nós são CSS autoral.
+   ========================================================================== */
+
+.cronologia { position: relative; }
+
+/* Eixo vertical central (só a partir de lg). */
+@media (min-width: 992px) {
+  .cronologia::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 50%;
+    width: 2px;
+    background: var(--mad-linha-forte);
+    transform: translateX(-50%);
+  }
+}
+
+.marco { position: relative; margin-bottom: 2.6rem; }
+.marco:last-child { margin-bottom: 0; }
+
+.marco-cartao {
+  background: var(--mad-cal);
+  border: 1px solid var(--mad-linha);
+  border-left: 4px solid var(--mad-anil);
+  padding: 1.4rem 1.5rem;
+  position: relative;
+}
+.marco-cartao h3 { margin-bottom: .55rem; }
+.marco-cartao p {
+  font-size: .95rem;
+  line-height: 1.62;
+  color: var(--mad-tinta-70);
+  margin-bottom: 0;
+}
+
+.marco-ano {
+  font-family: var(--mad-display);
+  font-weight: 700;
+  font-stretch: 88%;
+  font-size: 2rem;
+  line-height: 1;
+  color: var(--mad-anil);
+  display: block;
+  margin-bottom: .3rem;
+}
+
+/* Nó sobre o eixo. */
+@media (min-width: 992px) {
+  .marco::after {
+    content: "";
+    position: absolute;
+    top: 1.7rem;
+    left: 50%;
+    width: 13px;
+    height: 13px;
+    background: var(--mad-ocre);
+    border: 2px solid var(--mad-tinta);
+    transform: translateX(-50%) rotate(45deg);
+    z-index: 2;
+  }
+  /* Marcos ímpares alinham o texto à direita, encostando no eixo. */
+  .marco-esquerda .marco-cartao { text-align: right; border-left: 0; border-right: 4px solid var(--mad-anil); }
+  .marco-esquerda .marco-cartao p { margin-left: auto; }
+}
+
+/* Marco destacado: a Lei 10.639/2003. */
+.marco-chave .marco-cartao {
+  background: var(--mad-anil-900);
+  border-color: var(--mad-anil-900);
+  border-left-color: var(--mad-ocre);
+}
+.marco-chave .marco-cartao h3 { color: var(--mad-cal); }
+.marco-chave .marco-cartao p  { color: rgba(255, 255, 255, .8); }
+.marco-chave .marco-ano       { color: var(--mad-ocre); }
+.marco-chave .rotulo          { color: var(--mad-ocre); }
+@media (min-width: 992px) {
+  .marco-chave.marco-esquerda .marco-cartao { border-right-color: var(--mad-ocre); }
+}
+
+/* ==========================================================================
+   12. COMPONENTES BOOTSTRAP CUSTOMIZADOS
+   Todos usam a API de custom properties do próprio Bootstrap 5.3.
+   ========================================================================== */
+
+/* --- Botões --- */
+.btn {
+  font-family: var(--mad-display);
+  font-weight: 600;
+  font-stretch: 88%;
+  font-size: .82rem;
+  letter-spacing: .09em;
+  text-transform: uppercase;
+  --bs-btn-padding-x: 1.4rem;
+  --bs-btn-padding-y: .72rem;
+  --bs-btn-focus-box-shadow: 0 0 0 3px rgba(224, 165, 0, .55);
+}
+
+.btn-anil {
+  --bs-btn-color: #fff;
+  --bs-btn-bg: var(--mad-anil);
+  --bs-btn-border-color: var(--mad-anil);
+  --bs-btn-hover-color: #fff;
+  --bs-btn-hover-bg: var(--mad-anil-900);
+  --bs-btn-hover-border-color: var(--mad-anil-900);
+  --bs-btn-active-bg: var(--mad-anil-900);
+  --bs-btn-active-border-color: var(--mad-anil-900);
+}
+
+.btn-ocre {
+  --bs-btn-color: var(--mad-tinta);
+  --bs-btn-bg: var(--mad-ocre);
+  --bs-btn-border-color: var(--mad-ocre);
+  --bs-btn-hover-color: var(--mad-tinta);
+  --bs-btn-hover-bg: #f0b81f;
+  --bs-btn-hover-border-color: #f0b81f;
+  --bs-btn-active-bg: #c79200;
+  --bs-btn-active-border-color: #c79200;
+}
+
+.btn-contorno-tinta {
+  --bs-btn-color: var(--mad-tinta);
+  --bs-btn-border-color: var(--mad-tinta);
+  --bs-btn-bg: transparent;
+  --bs-btn-hover-color: #fff;
+  --bs-btn-hover-bg: var(--mad-tinta);
+  --bs-btn-hover-border-color: var(--mad-tinta);
+  --bs-btn-border-width: 2px;
+}
+
+.btn-contorno-cal {
+  --bs-btn-color: #fff;
+  --bs-btn-border-color: rgba(255, 255, 255, .6);
+  --bs-btn-bg: transparent;
+  --bs-btn-hover-color: var(--mad-anil-900);
+  --bs-btn-hover-bg: #fff;
+  --bs-btn-hover-border-color: #fff;
+  --bs-btn-border-width: 2px;
+}
+
+/* --- Nav pills (categorias do acervo) --- */
+.pills-acervo {
+  --bs-nav-pills-border-radius: 0;
+  --bs-nav-pills-link-active-bg: var(--mad-tinta);
+  --bs-nav-pills-link-active-color: #fff;
+  --bs-nav-link-color: var(--mad-tinta-70);
+  --bs-nav-link-hover-color: var(--mad-anil);
+  --bs-nav-link-padding-x: 1rem;
+  --bs-nav-link-padding-y: .5rem;
+  --bs-nav-link-font-size: .74rem;
+  gap: .4rem;
+  font-family: var(--mad-mono);
+  letter-spacing: .1em;
+  text-transform: uppercase;
+}
+.pills-acervo .nav-link { border: 1px solid var(--mad-linha-forte); }
+.pills-acervo .nav-link.active { border-color: var(--mad-tinta); }
+
+/* --- Accordion --- */
+.accordion-acervo {
+  --bs-accordion-border-color: var(--mad-linha);
+  --bs-accordion-bg: var(--mad-cal);
+  --bs-accordion-btn-bg: var(--mad-cal);
+  --bs-accordion-active-bg: var(--mad-papel-alto);
+  --bs-accordion-active-color: var(--mad-anil);
+  --bs-accordion-btn-focus-box-shadow: 0 0 0 3px rgba(224, 165, 0, .5);
+  --bs-accordion-btn-padding-y: 1.15rem;
+  --bs-accordion-body-padding-y: 1.4rem;
+  --bs-accordion-btn-icon-width: .95rem;
+}
+.accordion-acervo .accordion-button {
+  font-family: var(--mad-display);
+  font-weight: 600;
+  font-stretch: 88%;
+  font-size: 1rem;
+  letter-spacing: .01em;
+}
+.accordion-acervo .accordion-item + .accordion-item { border-top: 0; }
+
+/* --- Modal (ficha técnica ampliada) --- */
+.modal-acervo {
+  --bs-modal-border-radius: 0;
+  --bs-modal-border-color: var(--mad-tinta);
+  --bs-modal-border-width: 2px;
+  --bs-modal-header-border-color: var(--mad-linha);
+  --bs-modal-footer-border-color: var(--mad-linha);
+}
+.modal-acervo .modal-title {
+  font-size: 1.35rem;
+  text-transform: none;
+}
+
+/* --- Tabela --- */
+.tabela-acervo {
+  --bs-table-bg: var(--mad-cal);
+  --bs-table-striped-bg: var(--mad-papel-alto);
+  --bs-table-border-color: var(--mad-linha);
+  font-size: .9rem;
+}
+.tabela-acervo thead th {
+  font-family: var(--mad-mono);
+  font-size: .68rem;
+  font-weight: 600;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  color: var(--mad-cal);
+  background: var(--mad-tinta);
+  vertical-align: bottom;
+  white-space: nowrap;
+}
+.tabela-acervo td, .tabela-acervo th { padding: .7rem .85rem; }
+.tabela-acervo tbody td:first-child { font-family: var(--mad-mono); font-size: .78rem; white-space: nowrap; }
+
+/* --- Alertas --- */
+.alerta-direitos {
+  --bs-alert-bg: rgba(224, 165, 0, .14);
+  --bs-alert-border-color: var(--mad-ocre);
+  --bs-alert-color: var(--mad-tinta);
+  border-left-width: 5px;
+}
+.alerta-direitos .alert-heading {
+  font-size: 1.05rem;
+  margin-bottom: .5rem;
+}
+
+/* --- List group --- */
+.lista-acervo {
+  --bs-list-group-border-color: var(--mad-linha);
+  --bs-list-group-bg: var(--mad-cal);
+  --bs-list-group-action-hover-bg: var(--mad-papel-alto);
+  --bs-list-group-item-padding-y: .95rem;
+}
+
+/* --- Carousel --- */
+.carrossel-acervo {
+  border: 2px solid var(--mad-tinta);
+  background: var(--mad-anil-900);
+}
+/* As digitalizações têm proporções e textos internos próprios: limita-se a
+   altura e usa-se "contain" para não cortar legendas dentro da imagem. */
+.carrossel-acervo .carousel-item img {
+  height: clamp(280px, 38vw, 480px);
+  object-fit: contain;
+  background: var(--mad-anil-900);
+}
+.carrossel-acervo .carousel-caption {
+  inset-inline: 0;
+  bottom: 0;
+  padding: 3.5rem 1.5rem 1.5rem;
+  background: linear-gradient(to top, rgba(13, 28, 77, .96), rgba(13, 28, 77, 0));
+  text-align: left;
+}
+.carrossel-acervo .carousel-caption h3 { color: var(--mad-cal); }
+.carrossel-acervo .carousel-caption p {
+  color: rgba(255, 255, 255, .84);
+  font-size: .95rem;
+  margin-bottom: 0;
+  max-width: 56ch;
+}
+.carrossel-acervo .carousel-indicators [data-bs-target] {
+  width: 34px;
+  height: 4px;
+  border: 0;
+  background: rgba(255, 255, 255, .45);
+}
+.carrossel-acervo .carousel-indicators .active { background: var(--mad-ocre); }
+
+/* --- Progress --- */
+.progresso-acervo {
+  --bs-progress-height: 10px;
+  --bs-progress-bg: var(--mad-linha);
+  --bs-progress-border-radius: 0;
+  --bs-progress-bar-bg: var(--mad-anil);
+}
+.progresso-acervo.progresso-ocre { --bs-progress-bar-bg: var(--mad-ocre); }
+
+/* --- Pagination --- */
+.paginacao-acervo {
+  --bs-pagination-border-color: var(--mad-linha-forte);
+  --bs-pagination-color: var(--mad-tinta-70);
+  --bs-pagination-hover-color: var(--mad-anil);
+  --bs-pagination-hover-bg: var(--mad-papel-alto);
+  --bs-pagination-active-bg: var(--mad-tinta);
+  --bs-pagination-active-border-color: var(--mad-tinta);
+  --bs-pagination-focus-box-shadow: 0 0 0 3px rgba(224, 165, 0, .5);
+  font-family: var(--mad-mono);
+  font-size: .82rem;
+}
+
+/* --- Badge --- */
+.etiqueta {
+  font-family: var(--mad-mono);
+  font-size: .64rem;
+  font-weight: 500;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  padding: .35em .6em;
+  border-radius: 0;
+}
+
+/* --- Offcanvas (índice de referências) --- */
+.offcanvas-acervo {
+  --bs-offcanvas-bg: var(--mad-cal);
+  --bs-offcanvas-border-color: var(--mad-tinta);
+  --bs-offcanvas-width: 27rem;
+  /* O Bootstrap não limita a largura do offcanvas; sem isto, 27rem
+     ultrapassariam a tela em aparelhos estreitos. */
+  max-width: 100%;
+}
+.offcanvas-acervo .offcanvas-header { border-bottom: 2px solid var(--mad-tinta); }
+.offcanvas-acervo .offcanvas-title { font-size: 1.15rem; }
+
+/* ==========================================================================
+   13. FORMULÁRIO
+   Marcação estática do Bootstrap — a validação é responsabilidade do
+   servidor, fora do escopo desta entrega.
+   ========================================================================== */
+
+.form-acervo .form-label {
+  font-family: var(--mad-mono);
+  font-size: .7rem;
+  font-weight: 500;
+  letter-spacing: .11em;
+  text-transform: uppercase;
+  color: var(--mad-cinza);
+  margin-bottom: .35rem;
+}
+.form-acervo .form-control,
+.form-acervo .form-select {
+  border-color: var(--mad-linha-forte);
+  border-radius: 0;
+  padding: .68rem .85rem;
+  font-family: var(--mad-corpo);
+  font-size: .98rem;
+  background-color: var(--mad-cal);
+}
+.form-acervo .form-control:focus,
+.form-acervo .form-select:focus {
+  border-color: var(--mad-anil);
+  box-shadow: 0 0 0 3px rgba(29, 63, 168, .18);
+}
+.form-acervo .form-text { font-size: .82rem; color: var(--mad-cinza); }
+.form-acervo .form-check-input { border-radius: 0; border-color: var(--mad-linha-forte); }
+.form-acervo .form-check-input:checked {
+  background-color: var(--mad-anil);
+  border-color: var(--mad-anil);
+}
+.form-acervo .form-check-label { font-size: .93rem; }
+
+.caixa-formulario {
+  background: var(--mad-cal);
+  border: 2px solid var(--mad-tinta);
+  padding: clamp(1.5rem, 4vw, 2.6rem);
+}
+
+/* ==========================================================================
+   14. RODAPÉ
+   ========================================================================== */
+
+.rodape {
+  background: var(--mad-tinta);
+  color: rgba(255, 255, 255, .72);
+  padding-block: 3.5rem 0;
+  font-size: .93rem;
+}
+.rodape h2, .rodape h3 { color: var(--mad-cal); font-size: .82rem; letter-spacing: .11em; }
+.rodape a { color: rgba(255, 255, 255, .78); text-decoration: none; }
+.rodape a:hover { color: var(--mad-ocre); text-decoration: underline; }
+.rodape ul { list-style: none; padding: 0; margin: 0; }
+.rodape li { margin-bottom: .5rem; }
+.rodape .marca-nome { color: var(--mad-cal); }
+.rodape .marca-sub  { color: rgba(255, 255, 255, .55); }
+
+.rodape-base {
+  margin-top: 3rem;
+  padding-block: 1.4rem;
+  border-top: 1px solid rgba(255, 255, 255, .16);
+  font-family: var(--mad-mono);
+  font-size: .68rem;
+  letter-spacing: .06em;
+  color: rgba(255, 255, 255, .55);
+}
+
+/* ==========================================================================
+   15. RESPONSIVIDADE E MOVIMENTO REDUZIDO
+   ========================================================================== */
+
+@media (max-width: 991.98px) {
+  .navbar-acervo .navbar-nav { padding-block: .8rem; }
+  .navbar-acervo .nav-link { padding-inline: 0; }
+  .navbar-acervo .nav-link.active::after { left: 0; right: auto; width: 2.4rem; }
+  .campos > div { grid-template-columns: 5.8rem 1fr; }
+}
+
+@media (max-width: 575.98px) {
+  :root { --bs-body-font-size: 1rem; }
+  .campos > div { grid-template-columns: 1fr; gap: 0; }
+  .campos dt { margin-top: .35rem; }
+  .carrossel-acervo .carousel-caption { position: static; padding: 1.2rem; background: var(--mad-anil-900); }
+  .carrossel-acervo .carousel-caption h3 { font-size: 1.05rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    animation-duration: .001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .001ms !important;
+  }
+}
+
+/* Impressão: o site é um catálogo; deve sair legível no papel. */
+@media print {
+  .navbar-acervo, .faixa-topo, .rodape, .btn, .pular-conteudo { display: none !important; }
+  body { background: #fff; color: #000; font-size: 11pt; }
+  .hero, .cabecalho-pagina, .secao-escura { background: #fff !important; color: #000 !important; }
+  .hero h1, .cabecalho-pagina h1, .secao-escura h2, .secao-escura h3 { color: #000 !important; }
+  .ficha, .pilar, .marco-cartao { break-inside: avoid; }
+}
