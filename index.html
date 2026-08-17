@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Acervo Vivo é um museu digital dedicado à memória africana e afro-brasileira: registros históricos catalogados, exposições virtuais e material de apoio à Lei nº 10.639/2003.">
+  <meta name="author" content="Projeto acadêmico Acervo Vivo">
+  <title>Acervo Vivo — Museu Digital da Memória Afro-Brasileira</title>
+
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..100,400..700&family=IBM+Plex+Mono:wght@400;500;600&family=Spectral:ital,wght@0,300;0,400;0,600;1,400&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="css/estilo.css" rel="stylesheet">
+</head>
+<body>
+
+<a class="pular-conteudo" href="#conteudo">Pular para o conteúdo</a>
+
+<!-- ============================ FAIXA DE TOPO ============================ -->
+<div class="faixa-topo">
+  <div class="container d-flex flex-wrap justify-content-between gap-2">
+    <span>Acervo de livre acesso para ensino e pesquisa</span>
+    <span class="d-none d-md-inline">Citar é necessário &middot; pagar não &middot; <a href="participe.html#direitos">Ver política de uso</a></span>
+  </div>
+</div>
+
+<!-- ============================== NAVEGAÇÃO ============================== -->
+<header>
+  <nav class="navbar navbar-expand-lg navbar-acervo" aria-label="Navegação principal">
+    <div class="container">
+      <a class="marca navbar-brand p-0" href="index.html">
+        <img src="img/marca-acervo-vivo.svg" alt="">
+        <span class="marca-texto">
+          <span class="marca-nome">Acervo Vivo</span>
+          <span class="marca-sub">Memória africana e afro-brasileira</span>
+        </span>
+      </a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal"
+              aria-controls="menuPrincipal" aria-expanded="false" aria-label="Abrir menu de navegação">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse justify-content-end" id="menuPrincipal">
+        <ul class="navbar-nav">
+          <li class="nav-item"><a class="nav-link active" aria-current="page" href="index.html">Início</a></li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="acervo.html" role="button" data-bs-toggle="dropdown" aria-expanded="false">Acervo</a>
+            <ul class="dropdown-menu dropdown-menu-acervo">
+              <li><a class="dropdown-item" href="acervo.html">Todos os registros</a></li>
+              <li><hr class="dropdown-divider m-0"></li>
+              <li><a class="dropdown-item" href="acervo.html#fotografia">Fotografia</a></li>
+              <li><a class="dropdown-item" href="acervo.html#documento">Documento textual</a></li>
+              <li><a class="dropdown-item" href="acervo.html#som">Registro sonoro</a></li>
+              <li><a class="dropdown-item" href="acervo.html#audiovisual">Audiovisual</a></li>
+            </ul>
+          </li>
+          <li class="nav-item"><a class="nav-link" href="linha-do-tempo.html">Linha do tempo</a></li>
+          <li class="nav-item"><a class="nav-link" href="exposicoes.html">Exposições</a></li>
+          <li class="nav-item"><a class="nav-link" href="lei-10639.html">Lei 10.639</a></li>
+          <li class="nav-item"><a class="nav-link" href="participe.html">Participe</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+</header>
+
+<main id="conteudo">
+
+  <!-- ================================ HERO ================================ -->
+  <section class="hero py-5">
+    <div class="container py-lg-5">
+      <div class="row g-5 align-items-end">
+        <div class="col-lg-7">
+          <p class="rotulo rotulo-ocre mb-3">Museu digital &middot; acervo em construção permanente</p>
+          <h1 class="mb-4">O que não é indexado <span class="destaque-ocre">não é lembrado</span></h1>
+          <p class="entrada mb-4">
+            Este é um museu sem paredes e sem donos. Reúne fotografias, documentos, sons e
+            imagens em movimento da experiência africana e afro-brasileira — e mostra, junto
+            de cada peça, a ficha que a torna localizável. Porque um acervo só existe de fato
+            quando alguém consegue encontrá-lo.
+          </p>
+          <div class="d-flex flex-wrap gap-3">
+            <a class="btn btn-ocre" href="acervo.html">Percorrer o acervo</a>
+            <a class="btn btn-contorno-cal" href="participe.html">Doar um documento</a>
+          </div>
+        </div>
+
+        <!-- A própria página tem ficha: o museu se cataloga. -->
+        <div class="col-lg-5">
+          <p class="rotulo rotulo-cal mb-2">Ficha deste projeto</p>
+          <dl class="hero-ficha mb-0">
+            <dt>Registro</dt>
+            <dd>AV-000 &middot; raiz</dd>
+            <dt>Natureza</dt>
+            <dd>Museu digital de acesso aberto</dd>
+            <dt>Fundamento legal</dt>
+            <dd>Lei n.º 10.639/2003 &middot; Lei n.º 11.645/2008</dd>
+            <dt>Termos de indexação</dt>
+            <dd>áfrica; diáspora; raça; cor; racismo; patrimônio</dd>
+            <dt>Direitos</dt>
+            <dd>CC BY 4.0 &mdash; citação obrigatória</dd>
+          </dl>
+        </div>
+      </div>
+    </div>
+    <div class="tira-calibracao" aria-hidden="true">
+      <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+    </div>
+  </section>
+
+  <!-- ============================ 01 — O ÍNDICE ============================ -->
+  <section class="secao secao-cal">
+    <div class="container">
+      <div class="row g-5">
+        <div class="col-lg-6">
+          <h2 class="titulo-secao"><span class="numero">01</span> Por que um museu digital</h2>
+          <p>
+            Museus, galerias e centros de documentação dedicados à população afro-brasileira
+            sempre foram poucos e mal financiados. O resultado é conhecido: a memória de mais
+            da metade da população do país ficou dispersa em coleções particulares, em arquivos
+            estrangeiros e em suportes que se deterioram.
+          </p>
+          <p>
+            O digital não resolve isso sozinho. Ele não substitui o museu de tijolo nem repara
+            a ausência de política pública. Mas oferece um caminho: o documento que existe em
+            um único exemplar, guardado longe, pode passar a circular em cópia, gratuitamente,
+            para qualquer sala de aula do país.
+          </p>
+          <blockquote class="citacao">
+            O meio digital é um meio, não um fim em si mesmo; é como aprender uma língua
+            estrangeira — só serve se você tiver algo a dizer nela.
+            <cite>Livio Sansone, 2013</cite>
+          </blockquote>
+        </div>
+
+        <div class="col-lg-6">
+          <h2 class="titulo-secao"><span class="numero">02</span> O problema do índice</h2>
+          <p>
+            Um arquivo não esconde apenas o que não guarda. Ele esconde também o que guarda sem
+            catalogar. Durante décadas, os grandes acervos brasileiros descreveram seus
+            documentos sem nunca usar as palavras que permitiriam encontrá-los:
+          </p>
+          <div class="d-flex flex-wrap gap-2 my-4">
+            <span class="termo">século xix</span>
+            <span class="termo">costumes</span>
+            <span class="termo">folclore</span>
+            <span class="termo">retrato</span>
+            <span class="termo termo-novo">raça</span>
+            <span class="termo termo-novo">cor</span>
+            <span class="termo termo-novo">racismo</span>
+            <span class="termo termo-novo">negro</span>
+            <span class="termo termo-novo">áfrica</span>
+            <span class="termo termo-novo">afro-brasileiro</span>
+          </div>
+          <p class="mb-0">
+            Os termos em ocre são os que faltavam. Acrescentá-los ao índice não é detalhe
+            técnico: é o que transforma uma caixa fechada em documento consultável. Neste site,
+            todo registro traz seus termos de indexação à vista — a decisão de catalogação fica
+            exposta junto com a peça.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================ 03 — PILARES ============================ -->
+  <section class="secao">
+    <div class="container">
+      <h2 class="titulo-secao"><span class="numero">03</span> Quatro modos de formar um acervo</h2>
+      <p class="entrada texto-medida mb-5">
+        As peças chegam aqui por quatro caminhos distintos, e cada um deles carrega uma
+        posição política sobre a quem pertence a memória.
+      </p>
+
+      <div class="row row-cols-1 row-cols-md-2 row-cols-xl-4 g-4 pilares">
+        <div class="col">
+          <article class="pilar">
+            <p class="rotulo">Caminho 01</p>
+            <h3>Repatriação digital</h3>
+            <p>
+              Boa parte dos registros da vida negra brasileira está em instituições dos Estados
+              Unidos e da Europa. Pedimos que guardem os originais e liberem as cópias digitais,
+              sem custo de reprodução. O pesquisador deixa de precisar atravessar o Atlântico
+              para ler um documento produzido na sua própria cidade.
+            </p>
+          </article>
+        </div>
+        <div class="col">
+          <article class="pilar">
+            <p class="rotulo">Caminho 02</p>
+            <h3>Doação digital</h3>
+            <p>
+              Não queremos ficar com o objeto. Digitalizamos, catalogamos, exibimos na galeria
+              virtual e devolvemos o original ao dono — quando necessário, higienizado e com
+              orientação de guarda. O acervo cresce sem que ninguém perca o que é seu.
+            </p>
+          </article>
+        </div>
+        <div class="col">
+          <article class="pilar">
+            <p class="rotulo">Caminho 03</p>
+            <h3>Etnografia digital</h3>
+            <p>
+              Uma estação móvel de digitalização vai ao encontro das comunidades. O museu se
+              desloca, registra em campo e observa a própria recepção: o que as pessoas dizem
+              ao reconhecer, num documento antigo, a rua onde moram.
+            </p>
+          </article>
+        </div>
+        <div class="col">
+          <article class="pilar">
+            <p class="rotulo">Caminho 04</p>
+            <h3>Generosidade digital</h3>
+            <p>
+              Publicar o resultado da pesquisa é pouco. Compartilhamos também o caminho:
+              cadernos de campo, anotações, transcrições, correspondência. É a diferença entre
+              entregar a conclusão e entregar o método.
+            </p>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================== 04 — DESTAQUES ============================ -->
+  <section class="secao secao-cal">
+    <div class="container">
+      <h2 class="titulo-secao"><span class="numero">04</span> Entradas recentes no catálogo</h2>
+      <p class="entrada texto-medida mb-5">
+        Três registros abertos esta semana. Cada peça é publicada com sua ficha completa:
+        suporte, proveniência, resolução de preservação e situação de direitos.
+      </p>
+
+      <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+
+        <div class="col">
+          <article class="card ficha">
+            <div class="ficha-imagem">
+              <img src="img/scan-02.svg" alt="Documento manuscrito com carimbo de registro do arquivo, datado de 1938.">
+              <span class="ficha-suporte">Documento</span>
+              <span class="ficha-registro">AV-0147</span>
+            </div>
+            <div class="card-body">
+              <h3 class="ficha-titulo">Ata de fundação de sociedade beneficente</h3>
+              <p class="ficha-resumo">
+                Livro de atas de uma associação de auxílio mútuo formada por trabalhadores
+                negros do porto. Registra mensalidades, socorro a doentes e despesas de enterro.
+              </p>
+              <dl class="campos">
+                <div><dt>Data</dt><dd>1938</dd></div>
+                <div><dt>Suporte</dt><dd>Papel, manuscrito a tinta ferrogálica</dd></div>
+                <div><dt>Proveniência</dt><dd>Doação digital — acervo familiar</dd></div>
+                <div><dt>Direitos</dt><dd>Domínio público</dd></div>
+              </dl>
+            </div>
+          </article>
+        </div>
+
+        <div class="col">
+          <article class="card ficha">
+            <div class="ficha-imagem">
+              <img src="img/scan-03.svg" alt="Forma de onda de uma gravação sonora em fita magnética, com 42 minutos de duração.">
+              <span class="ficha-suporte">Som</span>
+              <span class="ficha-registro">AV-0148</span>
+            </div>
+            <div class="card-body">
+              <h3 class="ficha-titulo">Roda de samba gravada em quintal</h3>
+              <p class="ficha-resumo">
+                Gravação de campo com quatro cantadoras e percussão de prato e faca. Entre as
+                músicas, as participantes explicam de quem aprenderam cada verso.
+              </p>
+              <dl class="campos">
+                <div><dt>Data</dt><dd>1972</dd></div>
+                <div><dt>Suporte</dt><dd>Fita magnética 1/4 pol., 19 cm/s</dd></div>
+                <div><dt>Proveniência</dt><dd>Repatriação digital — arquivo universitário</dd></div>
+                <div><dt>Direitos</dt><dd>Uso educacional autorizado</dd></div>
+              </dl>
+            </div>
+          </article>
+        </div>
+
+        <div class="col">
+          <article class="card ficha">
+            <div class="ficha-imagem">
+              <img src="img/scan-08.svg" alt="Página de jornal da imprensa negra paulista, com manchete e três colunas de texto.">
+              <span class="ficha-suporte">Impresso</span>
+              <span class="ficha-registro">AV-0149</span>
+            </div>
+            <div class="card-body">
+              <h3 class="ficha-titulo">Exemplar de jornal da imprensa negra</h3>
+              <p class="ficha-resumo">
+                Periódico produzido por e para leitores negros, com editorial sobre acesso à
+                instrução pública, notas sociais e anúncios de comércio do bairro.
+              </p>
+              <dl class="campos">
+                <div><dt>Data</dt><dd>1933</dd></div>
+                <div><dt>Suporte</dt><dd>Papel-jornal, impressão tipográfica</dd></div>
+                <div><dt>Proveniência</dt><dd>Doação digital — coleção particular</dd></div>
+                <div><dt>Direitos</dt><dd>Domínio público</dd></div>
+              </dl>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <div class="mt-5">
+        <a class="btn btn-contorno-tinta" href="acervo.html">Ver todos os registros</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================ 05 — A LEI ============================== -->
+  <section class="secao secao-escura">
+    <div class="container">
+      <div class="row g-5 align-items-center">
+        <div class="col-lg-7">
+          <h2 class="titulo-secao"><span class="numero">05</span> A lei existe. Falta o acervo.</h2>
+          <p>
+            Desde 2003, ensinar história e cultura afro-brasileira é obrigatório em todas as
+            escolas do país. A norma é clara — o problema é o que o professor encontra quando
+            vai preparar a aula. Sem documentos digitalizados, sem fotografias liberadas, sem
+            gravações acessíveis, a lei vira texto sem lastro.
+          </p>
+          <p class="mb-4">
+            Todo material deste site está organizado para uso em sala: com ficha, com
+            proveniência declarada e com licença explícita. É a contribuição concreta que um
+            museu digital pode dar à aplicação da Lei n.º 10.639.
+          </p>
+          <a class="btn btn-ocre" href="lei-10639.html">O que a lei pede, na prática</a>
+        </div>
+
+        <div class="col-lg-5">
+          <div class="row g-4">
+            <div class="col-6">
+              <span class="numero-grande">2003</span>
+              <p class="rotulo rotulo-cal mt-2 mb-0">Ano da Lei n.º 10.639</p>
+            </div>
+            <div class="col-6">
+              <span class="numero-grande">2008</span>
+              <p class="rotulo rotulo-cal mt-2 mb-0">Lei n.º 11.645 amplia à história indígena</p>
+            </div>
+            <div class="col-6">
+              <span class="numero-grande">300</span>
+              <p class="rotulo rotulo-cal mt-2 mb-0">DPI, resolução de preservação</p>
+            </div>
+            <div class="col-6">
+              <span class="numero-grande">4</span>
+              <p class="rotulo rotulo-cal mt-2 mb-0">Modos de formação do acervo</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================== 06 — EXPOSIÇÕES =========================== -->
+  <section class="secao">
+    <div class="container">
+      <h2 class="titulo-secao"><span class="numero">06</span> Exposições em cartaz</h2>
+      <p class="entrada texto-medida mb-5">
+        Galerias temáticas montadas a partir de peças de diferentes procedências. Cada
+        exposição tem curadoria assinada e texto de sala.
+      </p>
+
+      <div class="row g-4">
+        <div class="col-md-6">
+          <a class="cartaz" href="exposicoes.html#casas">
+            <img src="img/scan-06.svg" alt="Planta esquemática de terreno com edificações, curso d'água e um terreiro destacado.">
+            <span class="cartaz-legenda">
+              <span class="rotulo rotulo-cal d-block mb-1">Exposição 01</span>
+              <h3>Casas brasileiras</h3>
+              <span class="d-block small">Moradia, quintal e terreiro como arquivos de família</span>
+            </span>
+          </a>
+        </div>
+        <div class="col-md-6">
+          <a class="cartaz" href="exposicoes.html#futebol">
+            <img src="img/scan-01.svg" alt="Fotografia em meio-tom com o retrato de um grupo de três pessoas.">
+            <span class="cartaz-legenda">
+              <span class="rotulo rotulo-cal d-block mb-1">Exposição 02</span>
+              <h3>Negros e futebol</h3>
+              <span class="d-block small">Do impedimento ao ídolo nacional, em cem anos de imagem</span>
+            </span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================== 07 — CHAMADA ============================= -->
+  <section class="secao-compacta secao-cal">
+    <div class="container">
+      <div class="marcas-registro border p-4 p-lg-5">
+        <div class="row g-4 align-items-center">
+          <div class="col-lg-8">
+            <p class="rotulo mb-2">Chamada permanente</p>
+            <h2 class="mb-3">Você guarda alguma coisa que ninguém catalogou</h2>
+            <p class="mb-0">
+              Fotografias de casamento, cadernetas de associação, cartas, fitas cassete,
+              programas de festa. O que está na caixa de sapato de uma família é fonte
+              primária. Digitalizamos, catalogamos e devolvemos o original.
+            </p>
+          </div>
+          <div class="col-lg-4 text-lg-end">
+            <a class="btn btn-anil" href="participe.html">Enviar um documento</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- =============================== RODAPÉ ================================ -->
+<footer class="rodape">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-lg-4">
+        <span class="marca mb-3">
+          <img src="img/marca-acervo-vivo.svg" alt="">
+          <span class="marca-texto">
+            <span class="marca-nome">Acervo Vivo</span>
+            <span class="marca-sub">Memória africana e afro-brasileira</span>
+          </span>
+        </span>
+        <p class="mb-0" style="max-width: 38ch;">
+          Museu digital de acesso aberto. Projeto acadêmico desenvolvido a partir da leitura
+          de <em>The Dilemmas of Digital Patrimonialization</em>, de Livio Sansone.
+        </p>
+      </div>
+
+      <div class="col-6 col-lg-2">
+        <h2 class="rotulo">Navegar</h2>
+        <ul>
+          <li><a href="index.html">Início</a></li>
+          <li><a href="acervo.html">Acervo</a></li>
+          <li><a href="linha-do-tempo.html">Linha do tempo</a></li>
+          <li><a href="exposicoes.html">Exposições</a></li>
+        </ul>
+      </div>
+
+      <div class="col-6 col-lg-3">
+        <h2 class="rotulo">Documentação</h2>
+        <ul>
+          <li><a href="lei-10639.html">Lei n.º 10.639/2003</a></li>
+          <li><a href="participe.html#direitos">Política de uso de imagem</a></li>
+          <li><a href="participe.html#referencias">Referências bibliográficas</a></li>
+          <li><a href="participe.html#sobre">Sobre o projeto</a></li>
+        </ul>
+      </div>
+
+      <div class="col-lg-3">
+        <h2 class="rotulo">Aviso</h2>
+        <p class="mb-0">
+          As peças exibidas são reconstituições gráficas criadas para este exercício
+          acadêmico. Nenhuma fotografia de terceiros foi utilizada.
+        </p>
+      </div>
+    </div>
+
+    <div class="rodape-base d-flex flex-wrap justify-content-between gap-2">
+      <span>Acervo Vivo &middot; conteúdo sob licença CC BY 4.0</span>
+      <span>Construído com HTML5, CSS3 e Bootstrap 5</span>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
