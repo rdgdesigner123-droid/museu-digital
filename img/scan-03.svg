@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-labelledby="t03">
+  <title id="t03">Representação gráfica de forma de onda de gravação sonora</title>
+  <rect width="800" height="600" fill="#0d1c4d"/>
+  <!-- Eixo -->
+  <line x1="40" y1="300" x2="760" y2="300" stroke="#ffffff" stroke-opacity=".25" stroke-width="2"/>
+  <!-- Forma de onda -->
+  <g fill="#e0a500">
+    <rect x="52"  y="270" width="10" height="60"/><rect x="72"  y="240" width="10" height="120"/>
+    <rect x="92"  y="196" width="10" height="208"/><rect x="112" y="150" width="10" height="300"/>
+    <rect x="132" y="214" width="10" height="172"/><rect x="152" y="258" width="10" height="84"/>
+    <rect x="172" y="180" width="10" height="240"/><rect x="192" y="120" width="10" height="360"/>
+    <rect x="212" y="168" width="10" height="264"/><rect x="232" y="246" width="10" height="108"/>
+    <rect x="252" y="282" width="10" height="36"/> <rect x="272" y="222" width="10" height="156"/>
+    <rect x="292" y="140" width="10" height="320"/><rect x="312" y="104" width="10" height="392"/>
+    <rect x="332" y="158" width="10" height="284"/><rect x="352" y="228" width="10" height="144"/>
+  </g>
+  <g fill="#edf0f4">
+    <rect x="372" y="264" width="10" height="72"/> <rect x="392" y="200" width="10" height="200"/>
+    <rect x="412" y="146" width="10" height="308"/><rect x="432" y="188" width="10" height="224"/>
+    <rect x="452" y="252" width="10" height="96"/> <rect x="472" y="286" width="10" height="28"/>
+    <rect x="492" y="230" width="10" height="140"/><rect x="512" y="164" width="10" height="272"/>
+    <rect x="532" y="132" width="10" height="336"/><rect x="552" y="192" width="10" height="216"/>
+    <rect x="572" y="248" width="10" height="104"/><rect x="592" y="276" width="10" height="48"/>
+    <rect x="612" y="218" width="10" height="164"/><rect x="632" y="174" width="10" height="252"/>
+    <rect x="652" y="236" width="10" height="128"/><rect x="672" y="266" width="10" height="68"/>
+    <rect x="692" y="284" width="10" height="32"/> <rect x="712" y="292" width="10" height="16"/>
+  </g>
+  <text x="40" y="552" font-family="monospace" font-size="20" fill="#ffffff" fill-opacity=".65">FITA MAGNÉTICA · 1/4 pol. · 19 cm/s · MONO</text>
+  <text x="760" y="552" font-family="monospace" font-size="20" fill="#e0a500" text-anchor="end">42 min 08 s</text>
+</svg>

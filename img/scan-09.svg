@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-labelledby="t09">
+  <title id="t09">Reprodução gráfica de retrato individual de estúdio em formato oval</title>
+  <defs>
+    <pattern id="p09" width="9" height="9" patternUnits="userSpaceOnUse">
+      <circle cx="4.5" cy="4.5" r="2.7" fill="#10131a" fill-opacity=".7"/>
+    </pattern>
+    <clipPath id="c09"><ellipse cx="400" cy="286" rx="180" ry="216"/></clipPath>
+  </defs>
+  <rect width="800" height="600" fill="#e6e2d8"/>
+  <!-- Cartão-suporte do estúdio -->
+  <rect x="150" y="24" width="500" height="552" fill="#f7f9fb" stroke="#c9d1dc" stroke-width="2"/>
+  <ellipse cx="400" cy="286" rx="180" ry="216" fill="#ffffff"/>
+  <g clip-path="url(#c09)">
+    <rect x="220" y="70" width="360" height="432" fill="url(#p09)"/>
+    <!-- Figura: cabeça, ombros e um lenço de cabeça -->
+    <path d="M400 452c-96 0-150 30-150 70v50h300v-50c0-40-54-70-150-70z" fill="#0d1c4d"/>
+    <ellipse cx="400" cy="300" rx="88" ry="104" fill="#10131a"/>
+    <path d="M312 268c0-70 40-112 88-112s88 42 88 112c0-14-176-14-176 0z" fill="#e0a500"/>
+    <path d="M318 250c22-46 60-70 82-70s60 24 82 70c-30-26-134-26-164 0z" fill="#8f6a00"/>
+    <rect x="352" y="404" width="96" height="46" fill="#1d3fa8"/>
+  </g>
+  <ellipse cx="400" cy="286" rx="180" ry="216" fill="none" stroke="#8f6a00" stroke-width="3"/>
+  <text x="400" y="546" font-family="monospace" font-size="21" fill="#5b6472" text-anchor="middle">PHOTOGRAPHIA UNIVERSAL</text>
+</svg>

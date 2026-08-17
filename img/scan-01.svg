@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-labelledby="t01">
+  <title id="t01">Reprodução gráfica de fotografia em preto e branco: retrato de grupo em meio-tom</title>
+  <defs>
+    <pattern id="p01" width="10" height="10" patternUnits="userSpaceOnUse">
+      <circle cx="5" cy="5" r="3.1" fill="#1d3fa8" fill-opacity=".55"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="600" fill="#edf0f4"/>
+  <rect x="48" y="42" width="704" height="470" fill="#ffffff" stroke="#c9d1dc"/>
+  <rect x="72" y="66" width="656" height="380" fill="url(#p01)"/>
+  <!-- Silhuetas de um retrato coletivo -->
+  <g fill="#0d1c4d">
+    <circle cx="220" cy="240" r="52"/><rect x="152" y="304" width="136" height="142"/>
+    <circle cx="400" cy="212" r="60"/><rect x="322" y="284" width="156" height="162"/>
+    <circle cx="580" cy="246" r="48"/><rect x="518" y="306" width="124" height="140"/>
+  </g>
+  <rect x="72" y="66" width="656" height="380" fill="none" stroke="#0d1c4d" stroke-width="2"/>
+  <text x="72" y="486" font-family="monospace" font-size="19" fill="#5b6472">FOTOGRAFIA · GELATINA/PRATA · 12 × 17 cm</text>
+</svg>

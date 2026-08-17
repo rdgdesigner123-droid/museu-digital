@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Marca do Acervo Vivo">
+  <title>Acervo Vivo</title>
+  <!-- Caixa de arquivo / mesa de digitalização -->
+  <rect x="2" y="2" width="60" height="60" fill="#0d1c4d"/>
+  <!-- Documentos empilhados: cada faixa é uma camada do acervo -->
+  <rect x="12" y="16" width="40" height="6" fill="#edf0f4"/>
+  <rect x="12" y="26" width="28" height="6" fill="#edf0f4"/>
+  <rect x="12" y="36" width="34" height="6" fill="#e0a500"/>
+  <rect x="12" y="46" width="20" height="6" fill="#edf0f4" opacity=".55"/>
+  <!-- Marca de registro: o canto que orienta o escaneamento -->
+  <path d="M52 44v8h-8" fill="none" stroke="#e0a500" stroke-width="2"/>
+</svg>

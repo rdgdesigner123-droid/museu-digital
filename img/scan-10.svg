@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-labelledby="t10">
+  <title id="t10">Reprodução gráfica de carta manuscrita com marcas de dobra e selo postal</title>
+  <rect width="800" height="600" fill="#edf0f4"/>
+  <rect x="120" y="40" width="560" height="520" fill="#ffffff" stroke="#c9d1dc" stroke-width="2"/>
+  <!-- Marcas de dobra do papel de carta -->
+  <g stroke="#c9d1dc" stroke-width="2" stroke-dasharray="10 8">
+    <path d="M120 213h560M120 387h560"/>
+  </g>
+  <!-- Selo colado no canto -->
+  <rect x="556" y="70" width="86" height="104" fill="#1d3fa8"/>
+  <rect x="566" y="80" width="66" height="84" fill="none" stroke="#edf0f4" stroke-width="2"/>
+  <circle cx="599" cy="112" r="20" fill="#e0a500"/>
+  <text x="599" y="156" font-family="monospace" font-size="17" fill="#edf0f4" text-anchor="middle">200 RS</text>
+  <!-- Carimbo circular sobre o selo -->
+  <circle cx="573" cy="140" r="42" fill="none" stroke="#10131a" stroke-width="3" stroke-opacity=".55"/>
+  <circle cx="573" cy="140" r="32" fill="none" stroke="#10131a" stroke-width="2" stroke-opacity=".45"/>
+  <!-- Corpo da carta -->
+  <g fill="#454c59">
+    <rect x="160" y="96" width="150" height="7"/>
+    <rect x="160" y="250" width="440" height="6"/><rect x="160" y="274" width="404" height="6"/>
+    <rect x="160" y="298" width="440" height="6"/><rect x="160" y="322" width="322" height="6"/>
+    <rect x="160" y="424" width="440" height="6"/><rect x="160" y="448" width="368" height="6"/>
+    <rect x="160" y="472" width="428" height="6"/>
+  </g>
+  <!-- Saudação e assinatura, em traço contínuo -->
+  <path d="M162 150c20-18 34 12 52-4s26 14 46-2" fill="none" stroke="#0d1c4d" stroke-width="4"/>
+  <path d="M400 522c30-24 50 16 76-6s38 20 62-6" fill="none" stroke="#0d1c4d" stroke-width="4"/>
+</svg>

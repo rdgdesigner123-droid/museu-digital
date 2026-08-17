@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="60" height="60" viewBox="0 0 60 60">
+  <!-- Grade de amostragem da digitalização: fios finos e marcas de registro
+       nos cruzamentos. Aplicada como textura discreta sobre o fundo anil. -->
+  <g stroke="#ffffff" stroke-opacity=".10" stroke-width="1" fill="none">
+    <path d="M0 15h60M0 45h60M15 0v60M45 0v60"/>
+  </g>
+  <g stroke="#ffffff" stroke-opacity=".2" stroke-width="1" fill="none">
+    <path d="M12 30h6M30 12v6M42 30h6M30 42v6"/>
+  </g>
+  <g fill="#ffffff" fill-opacity=".13">
+    <rect x="14" y="14" width="2" height="2"/>
+    <rect x="44" y="44" width="2" height="2"/>
+  </g>
+  <rect x="29" y="29" width="2" height="2" fill="#e0a500" fill-opacity=".35"/>
+</svg>

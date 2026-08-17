@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-labelledby="t02">
+  <title id="t02">Reprodução gráfica de documento manuscrito com carimbo de registro</title>
+  <rect width="800" height="600" fill="#edf0f4"/>
+  <rect x="90" y="30" width="620" height="540" fill="#ffffff" stroke="#c9d1dc"/>
+  <!-- Linhas de escrita -->
+  <g fill="#454c59">
+    <rect x="130" y="86" width="380" height="9"/>
+    <rect x="130" y="128" width="540" height="6"/><rect x="130" y="150" width="512" height="6"/>
+    <rect x="130" y="172" width="538" height="6"/><rect x="130" y="194" width="430" height="6"/>
+    <rect x="130" y="230" width="540" height="6"/><rect x="130" y="252" width="496" height="6"/>
+    <rect x="130" y="274" width="540" height="6"/><rect x="130" y="296" width="352" height="6"/>
+    <rect x="130" y="332" width="518" height="6"/><rect x="130" y="354" width="540" height="6"/>
+    <rect x="130" y="376" width="288" height="6"/>
+  </g>
+  <!-- Carimbo de registro, inclinado como no original -->
+  <g transform="rotate(-9 560 470)">
+    <rect x="452" y="428" width="216" height="84" fill="none" stroke="#a8171b" stroke-width="4"/>
+    <text x="560" y="466" font-family="monospace" font-size="26" fill="#a8171b" text-anchor="middle">REGISTRADO</text>
+    <text x="560" y="496" font-family="monospace" font-size="20" fill="#a8171b" text-anchor="middle">ARQ. 1938</text>
+  </g>
+  <!-- Assinatura -->
+  <path d="M132 470c26-22 44 14 66-6s34 18 58-4 40 12 62-8" fill="none" stroke="#0d1c4d" stroke-width="4"/>
+</svg>

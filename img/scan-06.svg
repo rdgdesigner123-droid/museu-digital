@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-labelledby="t06">
+  <title id="t06">Planta esquemática de terreno com edificações e curso d'água</title>
+  <rect width="800" height="600" fill="#edf0f4"/>
+  <!-- Curso d'água -->
+  <path d="M-10 470c120-40 180 40 300 10s200-80 330-40 200 10 200 10v160H-10z" fill="#1d3fa8" fill-opacity=".18"/>
+  <path d="M-10 470c120-40 180 40 300 10s200-80 330-40 200 10 200 10" fill="none" stroke="#1d3fa8" stroke-width="3"/>
+  <!-- Lotes -->
+  <g fill="none" stroke="#0d1c4d" stroke-width="2">
+    <path d="M70 90h180v150H70zM290 90h180v150H290zM510 90h180v150H510z"/>
+    <path d="M70 280h180v130H70zM290 280h180v130H290zM510 280h180v130H510z"/>
+  </g>
+  <!-- Edificações registradas -->
+  <g fill="#0d1c4d">
+    <rect x="104" y="126" width="80" height="60"/><rect x="330" y="126" width="100" height="60"/>
+    <rect x="548" y="126" width="72" height="60"/><rect x="118" y="312" width="86" height="54"/>
+    <rect x="548" y="312" width="94" height="54"/>
+  </g>
+  <!-- Edificação de interesse patrimonial -->
+  <rect x="330" y="306" width="106" height="66" fill="#e0a500" stroke="#0d1c4d" stroke-width="3"/>
+  <text x="383" y="396" font-family="monospace" font-size="19" fill="#8f6a00" text-anchor="middle">TERREIRO</text>
+  <!-- Rosa dos ventos -->
+  <g transform="translate(724 96)">
+    <path d="M0-36 8-8 36 0 8 8 0 36-8 8-36 0-8-8z" fill="#0d1c4d"/>
+    <text x="0" y="-46" font-family="monospace" font-size="18" fill="#0d1c4d" text-anchor="middle">N</text>
+  </g>
+  <text x="70" y="560" font-family="monospace" font-size="19" fill="#5b6472">ESC. 1:500 · LEVANTAMENTO DE CAMPO</text>
+</svg>

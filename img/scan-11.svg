@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-labelledby="t11">
+  <title id="t11">Quadro de vídeo transferido de fita, com código de tempo e barras de referência</title>
+  <rect width="800" height="600" fill="#10131a"/>
+  <!-- Imagem do quadro: cortejo em silhueta -->
+  <rect x="40" y="70" width="720" height="404" fill="#1d3fa8"/>
+  <rect x="40" y="70" width="720" height="150" fill="#0d1c4d"/>
+  <g fill="#0d1c4d">
+    <circle cx="150" cy="330" r="34"/><rect x="126" y="364" width="48" height="110"/>
+    <circle cx="262" cy="312" r="38"/><rect x="234" y="350" width="56" height="124"/>
+    <circle cx="392" cy="326" r="34"/><rect x="368" y="360" width="48" height="114"/>
+    <circle cx="510" cy="308" r="40"/><rect x="480" y="348" width="60" height="126"/>
+    <circle cx="640" cy="330" r="34"/><rect x="616" y="364" width="48" height="110"/>
+  </g>
+  <!-- Estandarte levantado pelo cortejo -->
+  <rect x="330" y="150" width="6" height="180" fill="#edf0f4"/>
+  <path d="M336 158h132v76H336z" fill="#e0a500"/>
+  <!-- Barras de referência de cor, à direita -->
+  <g>
+    <rect x="700" y="70" width="60" height="67" fill="#edf0f4"/>
+    <rect x="700" y="137" width="60" height="67" fill="#e0a500"/>
+    <rect x="700" y="204" width="60" height="67" fill="#1d3fa8"/>
+    <rect x="700" y="271" width="60" height="67" fill="#5b6472"/>
+    <rect x="700" y="338" width="60" height="67" fill="#a8171b"/>
+    <rect x="700" y="405" width="60" height="69" fill="#10131a"/>
+  </g>
+  <!-- Faixa de código de tempo -->
+  <rect x="40" y="496" width="720" height="52" fill="#0d1c4d"/>
+  <text x="60" y="530" font-family="monospace" font-size="26" fill="#e0a500">00:14:52:07</text>
+  <text x="740" y="530" font-family="monospace" font-size="22" fill="#edf0f4" text-anchor="end">VHS &#8594; ARQUIVO DIGITAL</text>
+</svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-labelledby="t04">
+  <title id="t04">Representação gráfica de tira de película cinematográfica com quatro fotogramas</title>
+  <rect width="800" height="600" fill="#edf0f4"/>
+  <rect x="0" y="110" width="800" height="380" fill="#10131a"/>
+  <!-- Perfurações -->
+  <g fill="#edf0f4">
+    <rect x="24" y="132" width="26" height="34"/><rect x="24" y="196" width="26" height="34"/>
+    <rect x="24" y="260" width="26" height="34"/><rect x="24" y="324" width="26" height="34"/>
+    <rect x="24" y="388" width="26" height="34"/><rect x="24" y="434" width="26" height="34"/>
+    <rect x="750" y="132" width="26" height="34"/><rect x="750" y="196" width="26" height="34"/>
+    <rect x="750" y="260" width="26" height="34"/><rect x="750" y="324" width="26" height="34"/>
+    <rect x="750" y="388" width="26" height="34"/><rect x="750" y="434" width="26" height="34"/>
+  </g>
+  <!-- Fotogramas: um gesto de roda que se desloca quadro a quadro -->
+  <g>
+    <rect x="76" y="150" width="150" height="300" fill="#1d3fa8"/>
+    <circle cx="151" cy="270" r="44" fill="#e0a500"/><rect x="131" y="318" width="40" height="96" fill="#0d1c4d"/>
+    <rect x="242" y="150" width="150" height="300" fill="#1d3fa8"/>
+    <circle cx="325" cy="262" r="44" fill="#e0a500"/><rect x="305" y="310" width="40" height="104" fill="#0d1c4d"/>
+    <rect x="408" y="150" width="150" height="300" fill="#1d3fa8"/>
+    <circle cx="497" cy="272" r="44" fill="#e0a500"/><rect x="477" y="320" width="40" height="94" fill="#0d1c4d"/>
+    <rect x="574" y="150" width="150" height="300" fill="#1d3fa8"/>
+    <circle cx="655" cy="258" r="44" fill="#e0a500"/><rect x="635" y="306" width="40" height="108" fill="#0d1c4d"/>
+  </g>
+  <text x="76" y="536" font-family="monospace" font-size="20" fill="#5b6472">PELÍCULA 16 mm · 24 q/s · SEM SOM</text>
+</svg>

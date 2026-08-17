@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-labelledby="t05">
+  <title id="t05">Desenho técnico de objeto tridimensional em vistas e curvas de nível</title>
+  <rect width="800" height="600" fill="#f7f9fb"/>
+  <!-- Grade milimetrada da prancheta -->
+  <g stroke="#c9d1dc" stroke-width="1">
+    <path d="M0 60h800M0 120h800M0 180h800M0 240h800M0 300h800M0 360h800M0 420h800M0 480h800M0 540h800"/>
+    <path d="M60 0v600M120 0v600M180 0v600M240 0v600M300 0v600M360 0v600M420 0v600M480 0v600M540 0v600M600 0v600M660 0v600M720 0v600"/>
+  </g>
+  <!-- Corpo do objeto: perfil de tambor -->
+  <path d="M250 150c0-22 66-34 150-34s150 12 150 34v300c0 22-66 34-150 34s-150-12-150-34z"
+        fill="#1d3fa8" fill-opacity=".12" stroke="#0d1c4d" stroke-width="3"/>
+  <ellipse cx="400" cy="150" rx="150" ry="34" fill="#e0a500" stroke="#0d1c4d" stroke-width="3"/>
+  <ellipse cx="400" cy="150" rx="112" ry="25" fill="none" stroke="#0d1c4d" stroke-width="2"/>
+  <!-- Amarrações -->
+  <g stroke="#0d1c4d" stroke-width="2" fill="none">
+    <path d="M250 218h300M250 300h300M250 382h300"/>
+    <path d="M262 184l276 68M538 184l-276 68M262 266l276 68M538 266l-276 68M262 348l276 68M538 348l-276 68"/>
+  </g>
+  <!-- Cotas -->
+  <g stroke="#a8171b" stroke-width="2" fill="#a8171b" font-family="monospace" font-size="19">
+    <path d="M600 150v334M592 150h16M592 484h16" fill="none"/>
+    <text x="618" y="324">64 cm</text>
+    <path d="M250 528h300M250 520v16M550 520v16" fill="none"/>
+    <text x="400" y="562" text-anchor="middle">42 cm</text>
+  </g>
+</svg>
