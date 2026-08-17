@@ -17,3 +17,6 @@ _debug.html
 
 # Node (caso um servidor local seja usado)
 node_modules/
+
+# Artefato de entrega (gerado localmente)
+*.docx
