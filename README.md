@@ -46,12 +46,16 @@ usaram (raça, cor, racismo, negro, África) aparecem marcados em ocre como acr�
 - **CSS3 autoral** (`css/estilo.css`) — sistema de tokens em custom properties, tematização do
   Bootstrap pela sua própria API de variáveis, grid CSS nas fichas, `clamp()` na escala
   tipográfica, `@media` de impressão e de movimento reduzido.
-- **Bootstrap 5.3.3** via CDN — grid responsivo e componentes.
+- **Bootstrap 5.3.3** — grid responsivo e componentes, com **cópia local** em
+  `vendor/bootstrap/`.
 - **SVG autoral** — 12 gráficos criados para o projeto (marca, padrão de fundo e 11
   “digitalizações”).
 
 Não há JavaScript autoral no projeto. O único script carregado é o `bootstrap.bundle.min.js`
 oficial, necessário para os componentes acionados por atributos `data-bs-*`.
+
+**O site funciona inteiramente offline.** Bootstrap e fontes estão versionados em `vendor/`, sem
+nenhuma requisição a CDN — verificado renderizando as páginas com o acesso à rede bloqueado.
 
 ### Componentes do Bootstrap utilizados
 
@@ -99,14 +103,21 @@ museu-digital-afro/
 │   ├── favicon.svg
 │   ├── padrao-trama.svg
 │   └── scan-01.svg … scan-11.svg
+├── vendor/
+│   ├── bootstrap/
+│   │   ├── bootstrap.min.css
+│   │   └── bootstrap.bundle.min.js
+│   └── fontes/
+│       ├── fontes.css
+│       └── *.woff2            (16 arquivos, subsets latin e latin-ext)
 └── README.md
 ```
 
 ## Como abrir localmente
 
-O projeto é estático: basta abrir `index.html` no navegador. Não há build nem dependências para
-instalar. As fontes e o Bootstrap são carregados por CDN, portanto a primeira abertura precisa de
-conexão com a internet.
+O projeto é estático: basta abrir `index.html` no navegador. Não há build, dependências a
+instalar nem necessidade de conexão com a internet — o Bootstrap e as fontes estão na pasta
+`vendor/`.
 
 Para servir por HTTP (opcional):
 
@@ -157,5 +168,13 @@ A lista completa está em `participe.html#referencias`.
 
 ## Licença
 
-Conteúdo textual e gráficos SVG sob [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.pt-BR)
-— citar é necessário, pagar não. O Bootstrap é distribuído sob licença MIT.
+Conteúdo textual e gráficos SVG autorais sob
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.pt-BR) — citar é necessário, pagar
+não.
+
+Software de terceiros incluído em `vendor/`, redistribuído sob suas respectivas licenças:
+
+| Componente | Licença |
+|---|---|
+| Bootstrap 5.3.3 | MIT — © 2011–2024 The Bootstrap Authors |
+| Archivo, Spectral, IBM Plex Mono | SIL Open Font License 1.1 |
