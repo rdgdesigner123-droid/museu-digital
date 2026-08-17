@@ -1,0 +1,820 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Registros catalogados do Acervo Vivo: fotografias, documentos textuais, gravações sonoras, audiovisual e impressos da memória africana e afro-brasileira.">
+  <title>Acervo — Acervo Vivo</title>
+
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..100,400..700&family=IBM+Plex+Mono:wght@400;500;600&family=Spectral:ital,wght@0,300;0,400;0,600;1,400&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="css/estilo.css" rel="stylesheet">
+</head>
+<body>
+
+<a class="pular-conteudo" href="#conteudo">Pular para o conteúdo</a>
+
+<div class="faixa-topo">
+  <div class="container d-flex flex-wrap justify-content-between gap-2">
+    <span>Acervo de livre acesso para ensino e pesquisa</span>
+    <span class="d-none d-md-inline">Citar é necessário &middot; pagar não &middot; <a href="participe.html#direitos">Ver política de uso</a></span>
+  </div>
+</div>
+
+<header>
+  <nav class="navbar navbar-expand-lg navbar-acervo" aria-label="Navegação principal">
+    <div class="container">
+      <a class="marca navbar-brand p-0" href="index.html">
+        <img src="img/marca-acervo-vivo.svg" alt="">
+        <span class="marca-texto">
+          <span class="marca-nome">Acervo Vivo</span>
+          <span class="marca-sub">Memória africana e afro-brasileira</span>
+        </span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal"
+              aria-controls="menuPrincipal" aria-expanded="false" aria-label="Abrir menu de navegação">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-end" id="menuPrincipal">
+        <ul class="navbar-nav">
+          <li class="nav-item"><a class="nav-link" href="index.html">Início</a></li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle active" aria-current="page" href="acervo.html" role="button" data-bs-toggle="dropdown" aria-expanded="false">Acervo</a>
+            <ul class="dropdown-menu dropdown-menu-acervo">
+              <li><a class="dropdown-item" href="acervo.html">Todos os registros</a></li>
+              <li><hr class="dropdown-divider m-0"></li>
+              <li><a class="dropdown-item" href="#fotografia">Fotografia</a></li>
+              <li><a class="dropdown-item" href="#documento">Documento textual</a></li>
+              <li><a class="dropdown-item" href="#som">Registro sonoro</a></li>
+              <li><a class="dropdown-item" href="#audiovisual">Audiovisual</a></li>
+            </ul>
+          </li>
+          <li class="nav-item"><a class="nav-link" href="linha-do-tempo.html">Linha do tempo</a></li>
+          <li class="nav-item"><a class="nav-link" href="exposicoes.html">Exposições</a></li>
+          <li class="nav-item"><a class="nav-link" href="lei-10639.html">Lei 10.639</a></li>
+          <li class="nav-item"><a class="nav-link" href="participe.html">Participe</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+</header>
+
+<main id="conteudo">
+
+  <!-- =========================== CABEÇALHO ============================== -->
+  <section class="cabecalho-pagina">
+    <div class="container">
+      <nav aria-label="Trilha de navegação">
+        <ol class="breadcrumb breadcrumb-acervo">
+          <li class="breadcrumb-item"><a href="index.html">Início</a></li>
+          <li class="breadcrumb-item active" aria-current="page">Acervo</li>
+        </ol>
+      </nav>
+      <h1 class="mb-3">Acervo catalogado</h1>
+      <p class="entrada mb-0 texto-medida">
+        Oito registros abertos à consulta, organizados por tipo de suporte. Cada peça traz a
+        ficha que a torna recuperável: proveniência, resolução de preservação e situação de
+        direitos declaradas desde o início.
+      </p>
+    </div>
+    <div class="tira-calibracao position-absolute bottom-0 start-0" aria-hidden="true">
+      <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+    </div>
+  </section>
+
+  <!-- ===================== ATALHOS E ESTADO DO ACERVO ==================== -->
+  <section class="secao-compacta secao-cal">
+    <div class="container">
+      <div class="row g-5">
+        <div class="col-lg-7">
+          <h2 class="rotulo mb-3">Ir para o suporte</h2>
+          <nav aria-label="Atalhos por tipo de suporte">
+            <ul class="nav nav-pills pills-acervo mb-0">
+              <li class="nav-item"><a class="nav-link" href="#fotografia">Fotografia (2)</a></li>
+              <li class="nav-item"><a class="nav-link" href="#documento">Documento (2)</a></li>
+              <li class="nav-item"><a class="nav-link" href="#som">Som (1)</a></li>
+              <li class="nav-item"><a class="nav-link" href="#audiovisual">Audiovisual (1)</a></li>
+              <li class="nav-item"><a class="nav-link" href="#impresso">Impresso (2)</a></li>
+              <li class="nav-item"><a class="nav-link" href="#indice">Índice geral</a></li>
+            </ul>
+          </nav>
+        </div>
+
+        <div class="col-lg-5">
+          <h2 class="rotulo mb-3">Situação da digitalização</h2>
+          <p class="mb-2 d-flex justify-content-between small">
+            <span>Catalogado e publicado</span><span class="fw-semibold">8 de 12</span>
+          </p>
+          <div class="progress progresso-acervo mb-4" role="progressbar" aria-label="Registros catalogados e publicados"
+               aria-valuenow="67" aria-valuemin="0" aria-valuemax="100">
+            <div class="progress-bar" style="width: 67%"></div>
+          </div>
+          <p class="mb-2 d-flex justify-content-between small">
+            <span>Digitalizado, aguardando ficha</span><span class="fw-semibold">4 de 12</span>
+          </p>
+          <div class="progress progresso-acervo progresso-ocre" role="progressbar" aria-label="Registros digitalizados aguardando catalogação"
+               aria-valuenow="33" aria-valuemin="0" aria-valuemax="100">
+            <div class="progress-bar" style="width: 33%"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================ FOTOGRAFIA ============================= -->
+  <section class="secao" id="fotografia">
+    <div class="container">
+      <h2 class="titulo-secao"><span class="numero">01</span> Fotografia</h2>
+      <div class="row row-cols-1 row-cols-md-2 g-4">
+
+        <div class="col">
+          <article class="card ficha">
+            <div class="ficha-imagem">
+              <img src="img/scan-01.svg" alt="Fotografia em meio-tom com retrato de três pessoas posando em grupo.">
+              <span class="ficha-suporte">Fotografia</span>
+              <span class="ficha-registro">AV-0101</span>
+            </div>
+            <div class="card-body d-flex flex-column">
+              <h3 class="ficha-titulo">Retrato coletivo de irmandade</h3>
+              <p class="ficha-resumo">
+                Membros de uma irmandade leiga posam com as insígnias da associação. A fotografia
+                acompanhava o livro de compromisso e servia de registro dos cargos do ano.
+              </p>
+              <dl class="campos mb-3">
+                <div><dt>Data</dt><dd>c. 1910</dd></div>
+                <div><dt>Suporte</dt><dd>Gelatina/prata sobre papel</dd></div>
+                <div><dt>Direitos</dt><dd>Domínio público</dd></div>
+              </dl>
+              <button type="button" class="btn btn-contorno-tinta btn-sm mt-auto align-self-start"
+                      data-bs-toggle="modal" data-bs-target="#ficha0101">Ver ficha completa</button>
+            </div>
+          </article>
+        </div>
+
+        <div class="col">
+          <article class="card ficha">
+            <div class="ficha-imagem">
+              <img src="img/scan-09.svg" alt="Retrato individual de estúdio em formato oval, sobre cartão de fotógrafo.">
+              <span class="ficha-suporte">Fotografia</span>
+              <span class="ficha-registro">AV-0102</span>
+            </div>
+            <div class="card-body d-flex flex-column">
+              <h3 class="ficha-titulo">Retrato de estúdio com pano de cabeça</h3>
+              <p class="ficha-resumo">
+                Retrato encomendado em estúdio comercial. O pano amarrado à cabeça e os brincos
+                de crioula identificam um repertório de vestir que a fotografia ajudou a fixar.
+              </p>
+              <dl class="campos mb-3">
+                <div><dt>Data</dt><dd>c. 1898</dd></div>
+                <div><dt>Suporte</dt><dd>Albumina sobre cartão</dd></div>
+                <div><dt>Direitos</dt><dd>Domínio público</dd></div>
+              </dl>
+              <button type="button" class="btn btn-contorno-tinta btn-sm mt-auto align-self-start"
+                      data-bs-toggle="modal" data-bs-target="#ficha0102">Ver ficha completa</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================= DOCUMENTO ============================= -->
+  <section class="secao secao-cal" id="documento">
+    <div class="container">
+      <h2 class="titulo-secao"><span class="numero">02</span> Documento textual</h2>
+      <div class="row row-cols-1 row-cols-md-2 g-4">
+
+        <div class="col">
+          <article class="card ficha">
+            <div class="ficha-imagem">
+              <img src="img/scan-02.svg" alt="Documento manuscrito com carimbo de registro do arquivo, datado de 1938.">
+              <span class="ficha-suporte">Documento</span>
+              <span class="ficha-registro">AV-0147</span>
+            </div>
+            <div class="card-body d-flex flex-column">
+              <h3 class="ficha-titulo">Ata de fundação de sociedade beneficente</h3>
+              <p class="ficha-resumo">
+                Livro de atas de uma associação de auxílio mútuo formada por trabalhadores do
+                porto. Registra mensalidades, socorro a doentes e despesas de enterro.
+              </p>
+              <dl class="campos mb-3">
+                <div><dt>Data</dt><dd>1938</dd></div>
+                <div><dt>Suporte</dt><dd>Papel, tinta ferrogálica</dd></div>
+                <div><dt>Direitos</dt><dd>Domínio público</dd></div>
+              </dl>
+              <button type="button" class="btn btn-contorno-tinta btn-sm mt-auto align-self-start"
+                      data-bs-toggle="modal" data-bs-target="#ficha0147">Ver ficha completa</button>
+            </div>
+          </article>
+        </div>
+
+        <div class="col">
+          <article class="card ficha">
+            <div class="ficha-imagem">
+              <img src="img/scan-10.svg" alt="Carta manuscrita com marcas de dobra, selo postal e carimbo circular.">
+              <span class="ficha-suporte">Documento</span>
+              <span class="ficha-registro">AV-0152</span>
+            </div>
+            <div class="card-body d-flex flex-column">
+              <h3 class="ficha-titulo">Carta de liberto a familiar</h3>
+              <p class="ficha-resumo">
+                Correspondência particular sobre trabalho, dívida e a intenção de comprar a
+                alforria de um parente. Um dos poucos documentos do acervo escritos em primeira
+                pessoa.
+              </p>
+              <dl class="campos mb-3">
+                <div><dt>Data</dt><dd>1884</dd></div>
+                <div><dt>Suporte</dt><dd>Papel de carta, tinta</dd></div>
+                <div><dt>Direitos</dt><dd>Domínio público</dd></div>
+              </dl>
+              <button type="button" class="btn btn-contorno-tinta btn-sm mt-auto align-self-start"
+                      data-bs-toggle="modal" data-bs-target="#ficha0152">Ver ficha completa</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================================ SOM ================================ -->
+  <section class="secao" id="som">
+    <div class="container">
+      <h2 class="titulo-secao"><span class="numero">03</span> Registro sonoro</h2>
+      <div class="row row-cols-1 row-cols-md-2 g-4">
+        <div class="col">
+          <article class="card ficha">
+            <div class="ficha-imagem">
+              <img src="img/scan-03.svg" alt="Forma de onda de gravação sonora em fita magnética, com 42 minutos de duração.">
+              <span class="ficha-suporte">Som</span>
+              <span class="ficha-registro">AV-0148</span>
+            </div>
+            <div class="card-body d-flex flex-column">
+              <h3 class="ficha-titulo">Roda de samba gravada em quintal</h3>
+              <p class="ficha-resumo">
+                Gravação de campo com quatro cantadoras e percussão de prato e faca. Entre as
+                músicas, as participantes explicam de quem aprenderam cada verso.
+              </p>
+              <dl class="campos mb-3">
+                <div><dt>Data</dt><dd>1972</dd></div>
+                <div><dt>Suporte</dt><dd>Fita magnética 1/4 pol.</dd></div>
+                <div><dt>Direitos</dt><dd>Uso educacional autorizado</dd></div>
+              </dl>
+              <button type="button" class="btn btn-contorno-tinta btn-sm mt-auto align-self-start"
+                      data-bs-toggle="modal" data-bs-target="#ficha0148">Ver ficha completa</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================ AUDIOVISUAL ============================ -->
+  <section class="secao secao-cal" id="audiovisual">
+    <div class="container">
+      <h2 class="titulo-secao"><span class="numero">04</span> Audiovisual</h2>
+      <div class="row row-cols-1 row-cols-md-2 g-4">
+        <div class="col">
+          <article class="card ficha">
+            <div class="ficha-imagem">
+              <img src="img/scan-11.svg" alt="Quadro de vídeo transferido de fita VHS, com código de tempo e barras de referência de cor.">
+              <span class="ficha-suporte">Audiovisual</span>
+              <span class="ficha-registro">AV-0161</span>
+            </div>
+            <div class="card-body d-flex flex-column">
+              <h3 class="ficha-titulo">Cortejo de festa gravado em vídeo</h3>
+              <p class="ficha-resumo">
+                Registro amador do cortejo de uma irmandade, feito por um morador da rua. As
+                barras de cor no início da fita indicam a transferência para arquivo digital.
+              </p>
+              <dl class="campos mb-3">
+                <div><dt>Data</dt><dd>1994</dd></div>
+                <div><dt>Suporte</dt><dd>Fita VHS &rarr; arquivo digital</dd></div>
+                <div><dt>Direitos</dt><dd>Autorização de imagem pendente</dd></div>
+              </dl>
+              <button type="button" class="btn btn-contorno-tinta btn-sm mt-auto align-self-start"
+                      data-bs-toggle="modal" data-bs-target="#ficha0161">Ver ficha completa</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================== IMPRESSO ============================= -->
+  <section class="secao" id="impresso">
+    <div class="container">
+      <h2 class="titulo-secao"><span class="numero">05</span> Impresso</h2>
+      <div class="row row-cols-1 row-cols-md-2 g-4">
+
+        <div class="col">
+          <article class="card ficha">
+            <div class="ficha-imagem">
+              <img src="img/scan-08.svg" alt="Página de jornal da imprensa negra paulista, com manchete e três colunas de texto.">
+              <span class="ficha-suporte">Impresso</span>
+              <span class="ficha-registro">AV-0149</span>
+            </div>
+            <div class="card-body d-flex flex-column">
+              <h3 class="ficha-titulo">Exemplar de jornal da imprensa negra</h3>
+              <p class="ficha-resumo">
+                Periódico produzido por e para leitores negros, com editorial sobre acesso à
+                instrução pública, notas sociais e anúncios do comércio do bairro.
+              </p>
+              <dl class="campos mb-3">
+                <div><dt>Data</dt><dd>1933</dd></div>
+                <div><dt>Suporte</dt><dd>Papel-jornal, tipografia</dd></div>
+                <div><dt>Direitos</dt><dd>Domínio público</dd></div>
+              </dl>
+              <button type="button" class="btn btn-contorno-tinta btn-sm mt-auto align-self-start"
+                      data-bs-toggle="modal" data-bs-target="#ficha0149">Ver ficha completa</button>
+            </div>
+          </article>
+        </div>
+
+        <div class="col">
+          <article class="card ficha">
+            <div class="ficha-imagem">
+              <img src="img/scan-07.svg" alt="Cartaz tipográfico vermelho e amarelo anunciando uma festa de samba de roda.">
+              <span class="ficha-suporte">Impresso</span>
+              <span class="ficha-registro">AV-0155</span>
+            </div>
+            <div class="card-body d-flex flex-column">
+              <h3 class="ficha-titulo">Cartaz de festa de samba de roda</h3>
+              <p class="ficha-resumo">
+                Cartaz de tipografia local, impresso em duas cores. Peças assim eram coladas em
+                muros e descartadas na semana seguinte — sobreviveram pouquíssimas.
+              </p>
+              <dl class="campos mb-3">
+                <div><dt>Data</dt><dd>1968</dd></div>
+                <div><dt>Suporte</dt><dd>Papel, tipografia em duas cores</dd></div>
+                <div><dt>Direitos</dt><dd>Domínio público</dd></div>
+              </dl>
+              <button type="button" class="btn btn-contorno-tinta btn-sm mt-auto align-self-start"
+                      data-bs-toggle="modal" data-bs-target="#ficha0155">Ver ficha completa</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================== ÍNDICE GERAL ============================ -->
+  <section class="secao secao-alto" id="indice">
+    <div class="container">
+      <h2 class="titulo-secao"><span class="numero">06</span> Índice geral do acervo</h2>
+      <p class="entrada texto-medida mb-4">
+        A tabela abaixo lista todos os registros — inclusive os que ainda estão em
+        processamento e por isso não aparecem nas galerias acima.
+      </p>
+
+      <div class="table-responsive">
+        <table class="table table-striped tabela-acervo align-middle">
+          <caption class="pt-3">Índice de registros do Acervo Vivo, ordenado por número de registro.</caption>
+          <thead>
+            <tr>
+              <th scope="col">Registro</th>
+              <th scope="col">Título</th>
+              <th scope="col">Suporte</th>
+              <th scope="col">Data</th>
+              <th scope="col">Proveniência</th>
+              <th scope="col">Situação</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">AV-0101</th>
+              <td>Retrato coletivo de irmandade</td><td>Fotografia</td><td>c. 1910</td>
+              <td>Doação digital</td><td><span class="badge etiqueta text-bg-success">Publicado</span></td>
+            </tr>
+            <tr>
+              <th scope="row">AV-0102</th>
+              <td>Retrato de estúdio com pano de cabeça</td><td>Fotografia</td><td>c. 1898</td>
+              <td>Repatriação digital</td><td><span class="badge etiqueta text-bg-success">Publicado</span></td>
+            </tr>
+            <tr>
+              <th scope="row">AV-0147</th>
+              <td>Ata de fundação de sociedade beneficente</td><td>Documento</td><td>1938</td>
+              <td>Doação digital</td><td><span class="badge etiqueta text-bg-success">Publicado</span></td>
+            </tr>
+            <tr>
+              <th scope="row">AV-0148</th>
+              <td>Roda de samba gravada em quintal</td><td>Som</td><td>1972</td>
+              <td>Repatriação digital</td><td><span class="badge etiqueta text-bg-success">Publicado</span></td>
+            </tr>
+            <tr>
+              <th scope="row">AV-0149</th>
+              <td>Exemplar de jornal da imprensa negra</td><td>Impresso</td><td>1933</td>
+              <td>Doação digital</td><td><span class="badge etiqueta text-bg-success">Publicado</span></td>
+            </tr>
+            <tr>
+              <th scope="row">AV-0152</th>
+              <td>Carta de liberto a familiar</td><td>Documento</td><td>1884</td>
+              <td>Repatriação digital</td><td><span class="badge etiqueta text-bg-success">Publicado</span></td>
+            </tr>
+            <tr>
+              <th scope="row">AV-0155</th>
+              <td>Cartaz de festa de samba de roda</td><td>Impresso</td><td>1968</td>
+              <td>Etnografia digital</td><td><span class="badge etiqueta text-bg-success">Publicado</span></td>
+            </tr>
+            <tr>
+              <th scope="row">AV-0158</th>
+              <td>Atabaque: desenho de documentação</td><td>Objeto</td><td>2011</td>
+              <td>Etnografia digital</td><td><span class="badge etiqueta text-bg-warning">Em catalogação</span></td>
+            </tr>
+            <tr>
+              <th scope="row">AV-0159</th>
+              <td>Planta de terreno com terreiro</td><td>Cartográfico</td><td>1957</td>
+              <td>Doação digital</td><td><span class="badge etiqueta text-bg-warning">Em catalogação</span></td>
+            </tr>
+            <tr>
+              <th scope="row">AV-0161</th>
+              <td>Cortejo de festa gravado em vídeo</td><td>Audiovisual</td><td>1994</td>
+              <td>Doação digital</td><td><span class="badge etiqueta text-bg-secondary">Direitos pendentes</span></td>
+            </tr>
+            <tr>
+              <th scope="row">AV-0163</th>
+              <td>Caderno de receitas de família</td><td>Documento</td><td>c. 1950</td>
+              <td>Doação digital</td><td><span class="badge etiqueta text-bg-warning">Em catalogação</span></td>
+            </tr>
+            <tr>
+              <th scope="row">AV-0164</th>
+              <td>Depoimento sobre memórias de trabalho</td><td>Som</td><td>2012</td>
+              <td>Etnografia digital</td><td><span class="badge etiqueta text-bg-secondary">Direitos pendentes</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <nav aria-label="Paginação do índice" class="mt-4">
+        <ul class="pagination paginacao-acervo mb-0">
+          <li class="page-item disabled"><span class="page-link">Anterior</span></li>
+          <li class="page-item active" aria-current="page"><span class="page-link">1</span></li>
+          <li class="page-item"><a class="page-link" href="#indice">2</a></li>
+          <li class="page-item"><a class="page-link" href="#indice">3</a></li>
+          <li class="page-item"><a class="page-link" href="#indice">Próxima</a></li>
+        </ul>
+      </nav>
+    </div>
+  </section>
+
+  <!-- ============================== AVISO ================================ -->
+  <section class="secao-compacta secao-cal">
+    <div class="container">
+      <div class="alert alerta-direitos mb-0" role="note">
+        <h2 class="alert-heading h4">Sobre as reproduções desta página</h2>
+        <p class="mb-0">
+          As imagens são reconstituições gráficas produzidas para este exercício acadêmico —
+          nenhuma fotografia de terceiros foi utilizada. As fichas seguem o padrão de descrição
+          que um acervo real adotaria, incluindo a declaração de direitos, que é justamente o
+          ponto mais delicado da digitalização de memória afro-brasileira.
+          <a href="participe.html#direitos" class="fw-semibold">Leia a política de uso de imagem</a>.
+        </p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ====================== FICHAS COMPLETAS (MODAIS) ====================== -->
+
+<div class="modal fade modal-acervo" id="ficha0101" tabindex="-1" aria-labelledby="t0101" aria-hidden="true">
+  <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+    <div class="modal-content">
+      <div class="modal-header">
+        <div>
+          <p class="rotulo mb-1">Registro AV-0101</p>
+          <h2 class="modal-title" id="t0101">Retrato coletivo de irmandade</h2>
+        </div>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Fechar"></button>
+      </div>
+      <div class="modal-body">
+        <img src="img/scan-01.svg" alt="Fotografia em meio-tom com retrato de três pessoas posando em grupo." class="mb-4 border midia-limitada">
+        <p>
+          As irmandades leigas foram, por muito tempo, a única forma de associação permitida à
+          população negra. Organizavam festas, garantiam enterro digno aos associados e
+          compravam alforrias. Este retrato foi feito para acompanhar o livro de compromisso do
+          ano e identificar os ocupantes dos cargos.
+        </p>
+        <dl class="campos">
+          <div><dt>Registro</dt><dd>AV-0101</dd></div>
+          <div><dt>Data</dt><dd>c. 1910</dd></div>
+          <div><dt>Suporte</dt><dd>Gelatina/prata sobre papel, 12 &times; 17 cm</dd></div>
+          <div><dt>Autoria</dt><dd>Não identificada</dd></div>
+          <div><dt>Proveniência</dt><dd>Doação digital &mdash; acervo familiar</dd></div>
+          <div><dt>Resolução</dt><dd>300 dpi (preservação) &middot; 64 dpi (consulta)</dd></div>
+          <div><dt>Direitos</dt><dd>Domínio público</dd></div>
+          <div><dt>Indexação</dt><dd>irmandade; associativismo; retrato; raça; religiosidade</dd></div>
+        </dl>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-contorno-tinta btn-sm" data-bs-dismiss="modal">Fechar</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="modal fade modal-acervo" id="ficha0102" tabindex="-1" aria-labelledby="t0102" aria-hidden="true">
+  <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+    <div class="modal-content">
+      <div class="modal-header">
+        <div>
+          <p class="rotulo mb-1">Registro AV-0102</p>
+          <h2 class="modal-title" id="t0102">Retrato de estúdio com pano de cabeça</h2>
+        </div>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Fechar"></button>
+      </div>
+      <div class="modal-body">
+        <img src="img/scan-09.svg" alt="Retrato individual de estúdio em formato oval, sobre cartão de fotógrafo." class="mb-4 border midia-limitada">
+        <p>
+          Encomendar um retrato em estúdio era caro e deliberado: a pessoa escolhia a roupa, a
+          pose e o que queria que ficasse. Retratos como este contrariam a imagem que a
+          fotografia etnográfica do mesmo período produzia sobre as mesmas pessoas.
+        </p>
+        <dl class="campos">
+          <div><dt>Registro</dt><dd>AV-0102</dd></div>
+          <div><dt>Data</dt><dd>c. 1898</dd></div>
+          <div><dt>Suporte</dt><dd>Albumina sobre cartão, 10 &times; 14 cm</dd></div>
+          <div><dt>Autoria</dt><dd>Estúdio comercial, assinatura no verso</dd></div>
+          <div><dt>Proveniência</dt><dd>Repatriação digital &mdash; arquivo estrangeiro</dd></div>
+          <div><dt>Resolução</dt><dd>300 dpi (preservação) &middot; 64 dpi (consulta)</dd></div>
+          <div><dt>Direitos</dt><dd>Domínio público</dd></div>
+          <div><dt>Indexação</dt><dd>retrato; vestuário; pano de cabeça; joalheria; cor</dd></div>
+        </dl>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-contorno-tinta btn-sm" data-bs-dismiss="modal">Fechar</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="modal fade modal-acervo" id="ficha0147" tabindex="-1" aria-labelledby="t0147" aria-hidden="true">
+  <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+    <div class="modal-content">
+      <div class="modal-header">
+        <div>
+          <p class="rotulo mb-1">Registro AV-0147</p>
+          <h2 class="modal-title" id="t0147">Ata de fundação de sociedade beneficente</h2>
+        </div>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Fechar"></button>
+      </div>
+      <div class="modal-body">
+        <img src="img/scan-02.svg" alt="Documento manuscrito com carimbo de registro do arquivo, datado de 1938." class="mb-4 border midia-limitada">
+        <p>
+          O livro abre com a lista de sócios fundadores e o valor da mensalidade. Nas páginas
+          seguintes, o secretário anota socorro a doentes, empréstimos e despesas de enterro —
+          uma rede de proteção construída sem nenhum apoio do Estado.
+        </p>
+        <dl class="campos">
+          <div><dt>Registro</dt><dd>AV-0147</dd></div>
+          <div><dt>Data</dt><dd>1938</dd></div>
+          <div><dt>Suporte</dt><dd>Papel, manuscrito a tinta ferrogálica</dd></div>
+          <div><dt>Autoria</dt><dd>Secretaria da sociedade</dd></div>
+          <div><dt>Proveniência</dt><dd>Doação digital &mdash; acervo familiar</dd></div>
+          <div><dt>Resolução</dt><dd>300 dpi (preservação) &middot; 64 dpi (consulta)</dd></div>
+          <div><dt>Direitos</dt><dd>Domínio público</dd></div>
+          <div><dt>Indexação</dt><dd>associativismo; auxílio mútuo; trabalho portuário; raça</dd></div>
+        </dl>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-contorno-tinta btn-sm" data-bs-dismiss="modal">Fechar</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="modal fade modal-acervo" id="ficha0152" tabindex="-1" aria-labelledby="t0152" aria-hidden="true">
+  <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+    <div class="modal-content">
+      <div class="modal-header">
+        <div>
+          <p class="rotulo mb-1">Registro AV-0152</p>
+          <h2 class="modal-title" id="t0152">Carta de liberto a familiar</h2>
+        </div>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Fechar"></button>
+      </div>
+      <div class="modal-body">
+        <img src="img/scan-10.svg" alt="Carta manuscrita com marcas de dobra, selo postal e carimbo circular." class="mb-4 border midia-limitada">
+        <p>
+          Documentos escritos em primeira pessoa por pessoas libertas são raríssimos. Esta carta
+          trata de assunto prático — jornada de trabalho, dívida, o dinheiro que falta para
+          comprar a alforria de um parente — e por isso mesmo diz muito sobre o período.
+        </p>
+        <dl class="campos">
+          <div><dt>Registro</dt><dd>AV-0152</dd></div>
+          <div><dt>Data</dt><dd>1884</dd></div>
+          <div><dt>Suporte</dt><dd>Papel de carta dobrado, tinta</dd></div>
+          <div><dt>Autoria</dt><dd>Remetente identificado apenas pelo primeiro nome</dd></div>
+          <div><dt>Proveniência</dt><dd>Repatriação digital &mdash; arquivo estrangeiro</dd></div>
+          <div><dt>Resolução</dt><dd>300 dpi (preservação) &middot; 64 dpi (consulta)</dd></div>
+          <div><dt>Direitos</dt><dd>Domínio público</dd></div>
+          <div><dt>Indexação</dt><dd>alforria; escravidão; correspondência; família; trabalho</dd></div>
+        </dl>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-contorno-tinta btn-sm" data-bs-dismiss="modal">Fechar</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="modal fade modal-acervo" id="ficha0148" tabindex="-1" aria-labelledby="t0148" aria-hidden="true">
+  <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+    <div class="modal-content">
+      <div class="modal-header">
+        <div>
+          <p class="rotulo mb-1">Registro AV-0148</p>
+          <h2 class="modal-title" id="t0148">Roda de samba gravada em quintal</h2>
+        </div>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Fechar"></button>
+      </div>
+      <div class="modal-body">
+        <img src="img/scan-03.svg" alt="Forma de onda de gravação sonora em fita magnética, com 42 minutos de duração." class="mb-4 border midia-limitada">
+        <p>
+          O interesse da fita não está só nas músicas. Nos intervalos, as cantadoras nomeiam de
+          quem aprenderam cada verso e corrigem umas às outras — uma cadeia de transmissão que
+          nenhuma partitura registraria.
+        </p>
+        <dl class="campos">
+          <div><dt>Registro</dt><dd>AV-0148</dd></div>
+          <div><dt>Data</dt><dd>1972</dd></div>
+          <div><dt>Suporte</dt><dd>Fita magnética 1/4 pol., 19 cm/s, mono</dd></div>
+          <div><dt>Duração</dt><dd>42 min 08 s</dd></div>
+          <div><dt>Proveniência</dt><dd>Repatriação digital &mdash; arquivo universitário</dd></div>
+          <div><dt>Resolução</dt><dd>96 kHz / 24 bits (preservação)</dd></div>
+          <div><dt>Direitos</dt><dd>Uso educacional autorizado pelas intérpretes</dd></div>
+          <div><dt>Indexação</dt><dd>samba de roda; oralidade; transmissão; patrimônio imaterial</dd></div>
+        </dl>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-contorno-tinta btn-sm" data-bs-dismiss="modal">Fechar</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="modal fade modal-acervo" id="ficha0161" tabindex="-1" aria-labelledby="t0161" aria-hidden="true">
+  <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+    <div class="modal-content">
+      <div class="modal-header">
+        <div>
+          <p class="rotulo mb-1">Registro AV-0161</p>
+          <h2 class="modal-title" id="t0161">Cortejo de festa gravado em vídeo</h2>
+        </div>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Fechar"></button>
+      </div>
+      <div class="modal-body">
+        <img src="img/scan-11.svg" alt="Quadro de vídeo transferido de fita VHS, com código de tempo e barras de referência de cor." class="mb-4 border midia-limitada">
+        <p>
+          Registro feito por um morador da rua, sem intenção documental. É exatamente esse tipo
+          de gravação doméstica que costuma desaparecer — e que mostra a festa de dentro, com o
+          som ambiente e as conversas de quem filma.
+        </p>
+        <div class="alert alerta-direitos" role="note">
+          <p class="mb-0">
+            <strong>Exibição restrita.</strong> Há pessoas identificáveis na imagem. O registro
+            fica visível em baixa resolução até que se obtenha autorização de uso de imagem dos
+            participantes ou de seus herdeiros.
+          </p>
+        </div>
+        <dl class="campos">
+          <div><dt>Registro</dt><dd>AV-0161</dd></div>
+          <div><dt>Data</dt><dd>1994</dd></div>
+          <div><dt>Suporte</dt><dd>Fita VHS &rarr; arquivo digital</dd></div>
+          <div><dt>Duração</dt><dd>18 min 41 s</dd></div>
+          <div><dt>Proveniência</dt><dd>Doação digital &mdash; morador da comunidade</dd></div>
+          <div><dt>Direitos</dt><dd>Autorização de imagem pendente</dd></div>
+          <div><dt>Indexação</dt><dd>cortejo; festa; irmandade; vídeo doméstico; direito de imagem</dd></div>
+        </dl>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-contorno-tinta btn-sm" data-bs-dismiss="modal">Fechar</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="modal fade modal-acervo" id="ficha0149" tabindex="-1" aria-labelledby="t0149" aria-hidden="true">
+  <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+    <div class="modal-content">
+      <div class="modal-header">
+        <div>
+          <p class="rotulo mb-1">Registro AV-0149</p>
+          <h2 class="modal-title" id="t0149">Exemplar de jornal da imprensa negra</h2>
+        </div>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Fechar"></button>
+      </div>
+      <div class="modal-body">
+        <img src="img/scan-08.svg" alt="Página de jornal da imprensa negra paulista, com manchete e três colunas de texto." class="mb-4 border midia-limitada">
+        <p>
+          A imprensa negra reuniu, entre as décadas de 1910 e 1960, dezenas de títulos feitos
+          por associações e clubes. Discutiam instrução, trabalho, discriminação no comércio e
+          organizavam a vida social — e são hoje uma das melhores fontes sobre o período.
+        </p>
+        <dl class="campos">
+          <div><dt>Registro</dt><dd>AV-0149</dd></div>
+          <div><dt>Data</dt><dd>1933</dd></div>
+          <div><dt>Suporte</dt><dd>Papel-jornal, impressão tipográfica</dd></div>
+          <div><dt>Autoria</dt><dd>Corpo editorial da associação</dd></div>
+          <div><dt>Proveniência</dt><dd>Doação digital &mdash; coleção particular</dd></div>
+          <div><dt>Resolução</dt><dd>300 dpi (preservação) &middot; 64 dpi (consulta)</dd></div>
+          <div><dt>Direitos</dt><dd>Domínio público</dd></div>
+          <div><dt>Indexação</dt><dd>imprensa negra; educação; racismo; associativismo</dd></div>
+        </dl>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-contorno-tinta btn-sm" data-bs-dismiss="modal">Fechar</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="modal fade modal-acervo" id="ficha0155" tabindex="-1" aria-labelledby="t0155" aria-hidden="true">
+  <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+    <div class="modal-content">
+      <div class="modal-header">
+        <div>
+          <p class="rotulo mb-1">Registro AV-0155</p>
+          <h2 class="modal-title" id="t0155">Cartaz de festa de samba de roda</h2>
+        </div>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Fechar"></button>
+      </div>
+      <div class="modal-body">
+        <img src="img/scan-07.svg" alt="Cartaz tipográfico vermelho e amarelo anunciando uma festa de samba de roda." class="mb-4 border midia-limitada">
+        <p>
+          Impresso na tipografia da cidade, em duas cores, para ser colado em muro e esquecido
+          na semana seguinte. A sobrevivência de um cartaz destes é acidente — e é por isso que
+          o material efêmero entra no acervo com prioridade.
+        </p>
+        <dl class="campos">
+          <div><dt>Registro</dt><dd>AV-0155</dd></div>
+          <div><dt>Data</dt><dd>1968</dd></div>
+          <div><dt>Suporte</dt><dd>Papel, tipografia em duas cores, 46 &times; 66 cm</dd></div>
+          <div><dt>Autoria</dt><dd>Tipografia local, sem crédito</dd></div>
+          <div><dt>Proveniência</dt><dd>Etnografia digital &mdash; estação móvel</dd></div>
+          <div><dt>Resolução</dt><dd>300 dpi (preservação) &middot; 64 dpi (consulta)</dd></div>
+          <div><dt>Direitos</dt><dd>Domínio público</dd></div>
+          <div><dt>Indexação</dt><dd>samba de roda; festa; efêmero; tipografia; patrimônio imaterial</dd></div>
+        </dl>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-contorno-tinta btn-sm" data-bs-dismiss="modal">Fechar</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<footer class="rodape">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-lg-4">
+        <span class="marca mb-3">
+          <img src="img/marca-acervo-vivo.svg" alt="">
+          <span class="marca-texto">
+            <span class="marca-nome">Acervo Vivo</span>
+            <span class="marca-sub">Memória africana e afro-brasileira</span>
+          </span>
+        </span>
+        <p class="mb-0" style="max-width: 38ch;">
+          Museu digital de acesso aberto. Projeto acadêmico desenvolvido a partir da leitura
+          de <em>The Dilemmas of Digital Patrimonialization</em>, de Livio Sansone.
+        </p>
+      </div>
+      <div class="col-6 col-lg-2">
+        <h2 class="rotulo">Navegar</h2>
+        <ul>
+          <li><a href="index.html">Início</a></li>
+          <li><a href="acervo.html">Acervo</a></li>
+          <li><a href="linha-do-tempo.html">Linha do tempo</a></li>
+          <li><a href="exposicoes.html">Exposições</a></li>
+        </ul>
+      </div>
+      <div class="col-6 col-lg-3">
+        <h2 class="rotulo">Documentação</h2>
+        <ul>
+          <li><a href="lei-10639.html">Lei n.º 10.639/2003</a></li>
+          <li><a href="participe.html#direitos">Política de uso de imagem</a></li>
+          <li><a href="participe.html#referencias">Referências bibliográficas</a></li>
+          <li><a href="participe.html#sobre">Sobre o projeto</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-3">
+        <h2 class="rotulo">Aviso</h2>
+        <p class="mb-0">
+          As peças exibidas são reconstituições gráficas criadas para este exercício
+          acadêmico. Nenhuma fotografia de terceiros foi utilizada.
+        </p>
+      </div>
+    </div>
+    <div class="rodape-base d-flex flex-wrap justify-content-between gap-2">
+      <span>Acervo Vivo &middot; conteúdo sob licença CC BY 4.0</span>
+      <span>Construído com HTML5, CSS3 e Bootstrap 5</span>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
